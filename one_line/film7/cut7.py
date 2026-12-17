@@ -229,7 +229,7 @@ SLIP = 9.0
 
 def items(d, t, mark, paths, cs):
     out = []
-    img = ol.grade_red(__import__('cam8').sharpen_hero(ol.frame(*mark.HERO, mark.hero_st(t))), mono_tone=(0.95, 0.94, 0.91), contrast=1.18)
+    img = ol.grade_red(__import__('cam8').sharpen_hero(__import__('cam8').hero_frame(*mark.HERO, mark.hero_st(t))), mono_tone=(0.95, 0.94, 0.91), contrast=1.18)
     rect = wl.cover_rect(640, 268, 1080, 1920, 0.56, 0.5)
     hp = scr_plane(DH)
     k = DH / F

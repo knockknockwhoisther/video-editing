@@ -1,0 +1,7 @@
+judder = std/mean of consecutive-frame change (lower = steadier motion)
+S6 hero 17.5-18.9s   P2    mean change  13.87  judder 0.43
+S6 hero 17.5-18.9s   P3v1  mean change  14.49  judder 0.41
+S6 hero 17.5-18.9s   P3    mean change  14.25  judder 0.28
+S7 hero 19.7-20.7s   P2    mean change   8.49  judder 0.49
+S7 hero 19.7-20.7s   P3v1  mean change  10.94  judder 0.41
+S7 hero 19.7-20.7s   P3    mean change  10.57  judder 0.36

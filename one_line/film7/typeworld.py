@@ -287,7 +287,7 @@ def _frame(t):
     fw, fh = 1080.0 * 1.3, 1920.0 * 1.3
     fpl = Plane((XO - fw / 2, CY - fh / 2, ZF), (1, 0, 0), (0, 1, 0))
     if t > 16.2:
-        img = exp_c.grade(__import__('cam8').sharpen_hero(ol.frame(*FINAL, final_st(t))))
+        img = exp_c.grade(__import__('cam8').sharpen_hero(__import__('cam8').hero_frame(*FINAL, final_st(t))))
         items.append(PlaneImage(fpl, img, wl.cover_rect(640, 268, fw, fh, 0.56, 0.5),
                                 clip=path_poly(ol.rect_poly(0, 0, fw, fh)), order=5))
     # the line

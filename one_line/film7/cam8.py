@@ -138,3 +138,11 @@ def sharpen(img, amount=0.7, sigma=1.4):
 def sharpen_hero(img):
     """The full-frame hero (S6 counter -> S7): v7 "sharp" = amount x 10 ("0" off)."""
     return sharpen(img, float(v7.V.get("sharp", "6")) / 10.0)
+
+
+def hero_frame(a, z, st):
+    """The full-frame hero (S6 counter -> S7 CUT) plays in slow motion (0.46-0.70x).  24 fps footage at that rate on a
+    30 fps timeline steps (a new source frame every 2-3 output frames: judder, measured in the optical flow).  Phase 3
+    reads it from the motion-interpolated 96 fps decode of the same window (v7 "smooth" = "1"; "0" = stepped)."""
+    import ol
+    return ol.frame(a, z, st, smooth=on() and v7.V.get("smooth", "1") == "1")

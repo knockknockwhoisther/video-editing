@@ -1,0 +1,107 @@
+{
+ "probe": {
+  "programs": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "duration": "25.000000",
+    "nb_read_frames": "750"
+   },
+   {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "duration": "25.000000",
+    "nb_read_frames": "1172"
+   }
+  ],
+  "format": {
+   "duration": "25.000000",
+   "size": "79318800"
+  }
+ },
+ "black": [],
+ "freeze": [],
+ "loudness_summary": "Summary: Integrated loudness: I: -14.0 LUFS Threshold: -24.3 LUFS Loudness range: LRA: 5.1 LU Threshold: -33.9 LUFS LRA low: -17.7 LUFS LRA high: -12.6 LUFS True peak: Peak: -1.5 dBFS",
+ "audio_vs_P2": {
+  "samples_P2": 2400256,
+  "samples_P3": 2400256,
+  "max_abs_diff": 0,
+  "corr": 1.0
+ },
+ "missing_frames": [],
+ "duplicate_consecutive_frames": [],
+ "black_frames": [],
+ "per_sequence": {
+  "S1": {
+   "frames": 147,
+   "mean_abs_change_vs_P2": 0.104,
+   "share_px_changed_gt8": 0.0013,
+   "detail_P2": 3.382,
+   "detail_P3": 3.383,
+   "identical_to_P2": 146
+  },
+  "S2": {
+   "frames": 73,
+   "mean_abs_change_vs_P2": 12.76,
+   "share_px_changed_gt8": 0.1581,
+   "detail_P2": 1.759,
+   "detail_P3": 1.828,
+   "identical_to_P2": 0
+  },
+  "S3": {
+   "frames": 74,
+   "mean_abs_change_vs_P2": 6.004,
+   "share_px_changed_gt8": 0.0991,
+   "detail_P2": 1.62,
+   "detail_P3": 1.621,
+   "identical_to_P2": 16
+  },
+  "S4": {
+   "frames": 91,
+   "mean_abs_change_vs_P2": 5.515,
+   "share_px_changed_gt8": 0.1486,
+   "detail_P2": 1.305,
+   "detail_P3": 1.294,
+   "identical_to_P2": 4
+  },
+  "S5": {
+   "frames": 128,
+   "mean_abs_change_vs_P2": 3.638,
+   "share_px_changed_gt8": 0.0675,
+   "detail_P2": 1.511,
+   "detail_P3": 1.506,
+   "identical_to_P2": 23
+  },
+  "S6": {
+   "frames": 55,
+   "mean_abs_change_vs_P2": 7.787,
+   "share_px_changed_gt8": 0.1838,
+   "detail_P2": 1.819,
+   "detail_P3": 1.88,
+   "identical_to_P2": 0
+  },
+  "S7": {
+   "frames": 92,
+   "mean_abs_change_vs_P2": 10.769,
+   "share_px_changed_gt8": 0.302,
+   "detail_P2": 1.971,
+   "detail_P3": 1.981,
+   "identical_to_P2": 3
+  },
+  "S8": {
+   "frames": 90,
+   "mean_abs_change_vs_P2": 0.0,
+   "share_px_changed_gt8": 0.0,
+   "detail_P2": 2.189,
+   "detail_P3": 2.189,
+   "identical_to_P2": 90
+  }
+ }
+}

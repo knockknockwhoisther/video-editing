@@ -15,7 +15,7 @@ ffmpeg -v error -y -i $P2 -i $P3 -filter_complex \
 # 2. the changed sequences, side by side, each at full speed and at half speed (motion review)
 mkdir -p $D/sequences
 while read N A Z; do
-  ffmpeg -v error -y -ss $A -t $(echo "$Z - $A" | bc) -i $P2 -ss $A -t $(echo "$Z - $A" | bc) -i $P3 -filter_complex \
+  ffmpeg -nostdin -v error -y -ss $A -t $(echo "$Z - $A" | bc) -i $P2 -ss $A -t $(echo "$Z - $A" | bc) -i $P3 -filter_complex \
    "[0:v]scale=540:960,$L='PHASE 2'[a];[1:v]scale=540:960,$L='PHASE 3'[b];[a][b]hstack,$T,split[v1][v2];[v2]setpts=2*PTS[v2s];[v1][v2s]concat=n=2:v=1:a=0[v]" \
    -map "[v]" -an -c:v libx264 -crf 17 -preset slow -pix_fmt yuv420p $D/sequences/SEQ_${N}_P2_vs_P3_full_then_half_speed.mp4
 done <<LIST

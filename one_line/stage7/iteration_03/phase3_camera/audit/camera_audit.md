@@ -91,5 +91,6 @@ The Phase 3 fix is in `film7/cam8.py` (`footage`, `play_window`, `hero_st`), wit
 | 18.93–21.87 | the S7 hero plays on in its take (window 488.0–491.75, camera cut at 491.88), decelerating 0.70× → 0.46× | no held frames (was 2.1 s) |
 | S1–S7 | 10 shots play inside their verified takes; where a take is too short, the playback eases into slow motion instead of freezing | no held source frames once a usage has started (st_trace p3) |
 | S6–S7 | the full-frame hero gets an unsharp mask at source resolution (amount 0.6, σ 1.4) | the number and lettering are crisper at 1:1 (`tests/sharp_cmp.jpg`) |
+| S6–S7 | the full-frame slow-motion hero is read from a motion-interpolated 96 fps decode of its own take (`cam8.hero_frame`, ffmpeg minterpolate mci/aobmc) instead of nearest 24 fps frames | judder (std/mean of frame-to-frame change, whole hero windows, P2 → P3 v1 → final): S6 0.43 → 0.41 → **0.28**, S7 0.49 → 0.41 → **0.36** (`audit/judder_final.txt`); detail unchanged (Laplacian variance 136.1 → 135.9); no interpolation artifacts at 1:1 (`tests/smooth_vs_stepped_crop.jpg`) |
 
 Tried and rejected: a longer page→horizon blend at the drop (0.42 s). It lowered nothing, because the tilt peak comes from the keys, and it moved the peak 0.16 s off the drop beat.

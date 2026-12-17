@@ -144,7 +144,7 @@ def _frame(t):
     # 1. C's hero shot, wiped off by the two sweepers
     if d < T_SWEEP[1] + 0.05 and not (forge7.mode() and d >= T_PIV[1]):
         fp = scr_plane(8000.0)
-        img = ol.grade_red(cam8.sharpen_hero(ol.frame(*HERO, hero_st(t))), mono_tone=(0.95, 0.94, 0.91), contrast=1.18)
+        img = ol.grade_red(cam8.sharpen_hero(cam8.hero_frame(*HERO, hero_st(t))), mono_tone=(0.95, 0.94, 0.91), contrast=1.18)
         cl, cr = sweep_c(d) if d >= T_SWEEP[0] else (C_MID, C_MID)
         reg = skia.Path()
         if d < T_SWEEP[0]:
