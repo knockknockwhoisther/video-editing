@@ -13,5 +13,65 @@
    0.0,
    37.39
   ]
+ },
+ "X5_counter_settle": {
+  "s7v": "cnt=SETTLE",
+  "frames": [
+   518,
+   580
+  ],
+  "seconds": [
+   17.267,
+   19.367
+  ],
+  "mean_abs_diff_vs_baseline": [
+   0.0,
+   61.62
+  ]
+ },
+ "X2_s7_punch": {
+  "s7v": "s7sep=PUNCH",
+  "frames": [
+   565,
+   600
+  ],
+  "seconds": [
+   18.833,
+   20.033
+  ],
+  "mean_abs_diff_vs_baseline": [
+   0.0,
+   39.11
+  ]
+ },
+ "X3_s7_ink_release": {
+  "s7v": "s7rel=INK",
+  "frames": [
+   584,
+   650
+  ],
+  "seconds": [
+   19.467,
+   21.7
+  ],
+  "mean_abs_diff_vs_baseline": [
+   0.0,
+   122.14
+  ]
+ },
+ "X4_chase_arc": {
+  "s7v": "chase=ARC",
+  "frames": [
+   240,
+   293
+  ],
+  "seconds": [
+   8.0,
+   9.8
+  ],
+  "mean_abs_diff_vs_baseline": [
+   0.0,
+   13.18
+  ]
  }
 }

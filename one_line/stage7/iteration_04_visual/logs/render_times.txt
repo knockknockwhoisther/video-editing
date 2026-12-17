@@ -1,3 +1,5 @@
 X1_throttle_ramp thr=RAMP 415-525 964s wall
 X5_counter_settle cnt=SETTLE 518-580 385s wall
 X2_s7_punch s7sep=PUNCH 565-600 145s wall
+X3_s7_ink_release s7rel=INK resumed 11 frames 112s wall
+X4_chase_arc chase=ARC resumed 54 frames 1061s wall
