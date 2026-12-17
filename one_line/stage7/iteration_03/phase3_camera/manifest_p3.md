@@ -24,3 +24,5 @@ Rule implemented in `film7/cam8.py footage()`. A usage keeps its Phase 2 rate wh
 Verification: `scripts/st_trace.py` records every footage read of the rendered film. Once a usage has started, no read repeats a source time (`audit/st_trace_p3_*.jsonl`). On the screen, the S7 hero's optical flow over 19.7–20.7 s rose from 2.8 to 5.5 px/frame (median): it moves.
 
 Slow-motion read of the hero (S6 FINAL, S7 HERO): the same windows, read from a motion-interpolated 96 fps decode of the same take (`cam8.hero_frame`, ffmpeg minterpolate). No source outside the window is used. This removes the 24 → 30 fps judder.
+
+Phase 3 closure QC: the interpolated reads cover film frames 486–656, from cache files `src_4ffbd6fbb7d8` (488.0–490.6 at 96 fps) and `src_3aa0fb5378c8` (488.0–491.75 at 96 fps). Their 24 fps originals are `src_0cfec6dd823c` and `src_9825e76f17a9`. No source outside the windows, no repeated source times, and no visible interpolation artifacts (`qc/INTERP_QC_REPORT.md`). The manifest is frozen with the camera baseline.

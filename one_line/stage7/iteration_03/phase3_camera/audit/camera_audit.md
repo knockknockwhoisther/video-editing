@@ -94,3 +94,10 @@ The Phase 3 fix is in `film7/cam8.py` (`footage`, `play_window`, `hero_st`), wit
 | S6–S7 | the full-frame slow-motion hero is read from a motion-interpolated 96 fps decode of its own take (`cam8.hero_frame`, ffmpeg minterpolate mci/aobmc) instead of nearest 24 fps frames | judder (std/mean of frame-to-frame change, whole hero windows, P2 → P3 v1 → final): S6 0.43 → 0.41 → **0.28**, S7 0.49 → 0.41 → **0.36** (`audit/judder_final.txt`); detail unchanged (Laplacian variance 136.1 → 135.9); no interpolation artifacts at 1:1 (`tests/smooth_vs_stepped_crop.jpg`) |
 
 Tried and rejected: a longer page→horizon blend at the drop (0.42 s). It lowered nothing, because the tilt peak comes from the keys, and it moved the peak 0.16 s off the drop beat.
+
+## Phase 3 closure: interpolation QC
+The interpolated hero passed the final QC (`qc/INTERP_QC_REPORT.md`) with no corrections.
+- Judder and temporal consistency on the final film, P2 → v1 → final: S6 judder 0.43 → 0.41 → 0.28; S7 judder 0.49 → 0.41 → 0.36; S7 temporal residual 5.00 → 5.35 → 4.11; no frame spikes.
+- Hero source time rises strictly frame to frame: 488.10 → 489.99 (S6) and 490.01 → 491.70 (S7).
+- The known minterpolate tears at source 394–403 are read only at film frames 650–655, under the paper and logo, so they are invisible.
+- The camera choreography is frozen at this state (baseline: `BASELINE.md`).

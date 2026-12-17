@@ -1,0 +1,14 @@
+{
+ "reads": 1215,
+ "film_frames": 171,
+ "unique_source_frames": 335,
+ "originals": 82,
+ "interpolated": 253,
+ "orig_match_max": 0.0,
+ "calib_p99_median": 30.604999999999997,
+ "calib_max_p95": 111.04900000000005,
+ "interp_p99_median": 13.69,
+ "interp_max_p95": 58.278,
+ "detail_ratio_interp_min": 0.68,
+ "detail_ratio_interp_median": 0.764
+}

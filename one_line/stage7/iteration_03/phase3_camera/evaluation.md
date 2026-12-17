@@ -55,3 +55,18 @@ These were tried and rejected:
 - Kept for reference:
   - `renders/ONE_LINE_P3_CAMERA_v1_stepped_hero_1080x1920.mp4` and `renders/COMPARE_P2_vs_P3v1_full.mp4`: P3 before the hero interpolation
   - `renders/sequences/v1_stepped_hero/` and `sheets/v1_stepped_hero/`
+
+## Phase 3 closure: final QC (added after approval in principle)
+**Interpolation audit: PASS.** All 181 re-rendered frames (480–660) were inspected on review sheets, and every flagged case was checked at 1:1 against the stepped render and the source originals. The source-level checks covered block tearing, ghosting, residual against an independent flow interpolation, and detail. The film-level checks covered temporal consistency and sharpness pulsing.
+- minterpolate *does* tear the race number and helmet in source frames 394–403. Those frames are read only at film frames 650–655, where the hero is fully covered, and the film there is pixel-identical (±2 levels) to the stepped render.
+- Mild kerb block steps elsewhere are outside the 9:16 crop or hidden by the grade and grain.
+- Rejected frames: none. Corrections: none. The film was not changed.
+
+Final QA on the encoded film:
+- 750 frames, 25.000 s, 1080×1920, 30 fps; no black, frozen, missing or duplicate frames;
+- audio bit-identical to the 2C mix;
+- S1 146 of 147 and S8 90 of 90 identical to P2;
+- hero source time strictly increasing;
+- encode against master frames: PSNR at least 37.6 dB (mean 40.6).
+
+Phase 3 is **closed**. The approved camera baseline is `renders/ONE_LINE_P3_CAMERA_BASELINE_APPROVED_1080x1920.mp4`; see `BASELINE.md` and `qc/INTERP_QC_REPORT.md`. The self-score is unchanged at about 8.3–8.4, and it is not a creative approval of the film as a whole.

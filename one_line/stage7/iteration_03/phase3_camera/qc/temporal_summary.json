@@ -1,0 +1,41 @@
+{
+ "S6 486-548 P2": {
+  "tc_mean": 6.227,
+  "tc_p995_max": 133.4,
+  "sharp_mean": 135.8,
+  "sharp_pulsing": 0.0609
+ },
+ "S6 486-548 P3v1": {
+  "tc_mean": 6.233,
+  "tc_p995_max": 136.8,
+  "sharp_mean": 141.3,
+  "sharp_pulsing": 0.0738
+ },
+ "S6 486-548 P3": {
+  "tc_mean": 5.868,
+  "tc_p995_max": 136.8,
+  "sharp_mean": 137.4,
+  "sharp_pulsing": 0.0645
+ },
+ "S7 549-635 (hero visible) P2": {
+  "tc_mean": 5.001,
+  "tc_p995_max": 71.7,
+  "sharp_mean": 180.9,
+  "sharp_pulsing": 0.0785
+ },
+ "S7 549-635 (hero visible) P3v1": {
+  "tc_mean": 5.346,
+  "tc_p995_max": 77.4,
+  "sharp_mean": 188.6,
+  "sharp_pulsing": 0.0789
+ },
+ "S7 549-635 (hero visible) P3": {
+  "tc_mean": 4.107,
+  "tc_p995_max": 77.3,
+  "sharp_mean": 181.4,
+  "sharp_pulsing": 0.0701
+ },
+ "P3 sharp, frames with an original source read": 160.2,
+ "P3 sharp, interpolated-only frames": 165.2,
+ "P3_tc_spikes": []
+}

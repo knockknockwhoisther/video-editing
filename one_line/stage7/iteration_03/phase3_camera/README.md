@@ -1,5 +1,7 @@
 # Phase 3: camera choreography, motion and visual refinement
 
+**Phase 3 is closed.** The approved camera baseline is `renders/ONE_LINE_P3_CAMERA_BASELINE_APPROVED_1080x1920.mp4` (`BASELINE.md`, git tag `phase3-camera-baseline`). The final interpolation QC passed: `qc/INTERP_QC_REPORT.md`.
+
 Start with `evaluation.md`, then watch `renders/COMPARE_P2_vs_P3_full.mp4`.
 
 ## Where the changes live
@@ -29,3 +31,6 @@ Switches: `S7V=sharp=0` turns off the hero sharpening; `S7V=smooth=0` turns off 
 
 ## Re-rendering
 Frames go to `frames/film_p3/` (not committed). Rendering takes about 20–30 s per frame per process, and 3–4 processes fit in memory. Encode settings: libx264 CRF 17, preset slow, yuv420p; audio stream-copied from the 2C mix.
+
+## Closure QC scripts
+`qc_smooth_trace.py` (interpolated reads per frame), `qc_decode_keys.py` (cache files), `qc_interp_audit.py`, `qc_blockiness.py`, `qc_tear_sheet.py`, `qc_ghost.py` (source level), `qc_film_crops.py`, `qc_temporal.py`, `qc_review_sheets.py` (film level). Outputs are in `qc/`.

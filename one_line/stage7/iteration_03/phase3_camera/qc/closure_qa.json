@@ -1,0 +1,185 @@
+{
+ "probe": [
+  {
+   "codec_type": "video",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30/1",
+   "nb_read_frames": "750",
+   "duration": "25.000000",
+   "sample_rate": null
+  },
+  {
+   "codec_type": "audio",
+   "width": null,
+   "height": null,
+   "r_frame_rate": "0/0",
+   "nb_read_frames": "1172",
+   "duration": "25.000000",
+   "sample_rate": "48000"
+  }
+ ],
+ "black": [],
+ "freeze": [],
+ "missing_frames": [],
+ "duplicate_consecutive_frames": [],
+ "black_frames": [],
+ "audio_vs_P2": {
+  "samples_P2": 2400256,
+  "samples_P3": 2400256,
+  "max_abs_diff": 0,
+  "corr": 1.0
+ },
+ "loudness_summary": "Summary: Integrated loudness: I: -14.0 LUFS Threshold: -24.3 LUFS Loudness range: LRA: 5.1 LU Threshold: -33.9 LUFS LRA low: -17.7 LUFS LRA high: -12.6 LUFS True peak: Peak: -1.5 dBFS",
+ "S1_identical": 146,
+ "S8_identical": 90,
+ "decoded_frames": 750,
+ "encode_psnr_min_db": 37.62,
+ "encode_psnr_mean_db": 40.56,
+ "frames_outside_480_660_differing_from_v1_beyond_codec_noise": [
+  478,
+  661,
+  662,
+  663,
+  664,
+  665,
+  666,
+  667,
+  668,
+  669,
+  670,
+  671,
+  672,
+  673,
+  674,
+  675,
+  676,
+  677,
+  678,
+  679,
+  680,
+  681,
+  682,
+  683,
+  684,
+  685,
+  686,
+  687,
+  688,
+  689,
+  690,
+  691,
+  692,
+  693,
+  694,
+  695,
+  696,
+  697,
+  698,
+  699,
+  700,
+  701,
+  702,
+  703,
+  704,
+  705,
+  706,
+  707,
+  708,
+  709,
+  710,
+  711,
+  712,
+  713,
+  714,
+  715,
+  716,
+  717,
+  718,
+  719,
+  720,
+  721,
+  722,
+  723,
+  724,
+  725,
+  726,
+  727,
+  728,
+  729,
+  730,
+  731,
+  732,
+  733,
+  734,
+  735,
+  736,
+  737,
+  738,
+  739,
+  740,
+  741,
+  742,
+  743,
+  744,
+  745,
+  746,
+  747,
+  748,
+  749
+ ],
+ "hero_source_time": [
+  {
+   "window": [
+    488.0,
+    490.6
+   ],
+   "frames": 82,
+   "first": [
+    486,
+    488.0973
+   ],
+   "last": [
+    567,
+    489.9873
+   ],
+   "non_increasing_steps": []
+  },
+  {
+   "window": [
+    488.0,
+    491.75
+   ],
+   "frames": 89,
+   "first": [
+    568,
+    490.0107
+   ],
+   "last": [
+    656,
+    491.7
+   ],
+   "non_increasing_steps": []
+  }
+ ],
+ "original_final": {
+  "path": "final/one_line_superbike_final.mp4",
+  "bytes": 47052349,
+  "md5": "8ccdd697145049f8d99342fd798afcab"
+ },
+ "phase2_film": {
+  "path": "one_line/stage7/iteration_03/phase2_footage/renders/ONE_LINE_P2_FOOTAGE_1080x1920.mp4",
+  "bytes": 79050673,
+  "md5": "802fd7490a4e127a14139687e76ca45b"
+ },
+ "p3_v1_stepped": {
+  "path": "one_line/stage7/iteration_03/phase3_camera/renders/ONE_LINE_P3_CAMERA_v1_stepped_hero_1080x1920.mp4",
+  "bytes": 79673089,
+  "md5": "3abdf5a92259d36e1931c0e2772c40dd"
+ },
+ "p3_final": {
+  "path": "one_line/stage7/iteration_03/phase3_camera/renders/ONE_LINE_P3_CAMERA_1080x1920.mp4",
+  "bytes": 79318800,
+  "md5": "06c4e8b48cb26097eccdf00c6c0f3d1f"
+ }
+}
