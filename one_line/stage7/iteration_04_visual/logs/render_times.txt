@@ -1,1 +1,3 @@
 X1_throttle_ramp thr=RAMP 415-525 964s wall
+X5_counter_settle cnt=SETTLE 518-580 385s wall
+X2_s7_punch s7sep=PUNCH 565-600 145s wall
