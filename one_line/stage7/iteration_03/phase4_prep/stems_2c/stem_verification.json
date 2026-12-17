@@ -1,0 +1,61 @@
+{
+ "regenerated_vs_original_identical_samples": true,
+ "regenerated_vs_original_max_lsb": 0,
+ "stems_through_master_chain_vs_original_max_lsb": 1,
+ "stems_through_master_chain_vs_original_max_lsb_excl_last_10ms": 1,
+ "stems_through_master_chain_identical_samples_share": 0.999995,
+ "raw_sum_vs_mix_residual_db": -20.4,
+ "raw_sum_peak_dbfs": 2.68,
+ "ONE_LINE_2C_STEM_1_MUSIC.wav": {
+  "integrated_lufs": -15.0,
+  "true_peak_dbtp": -3.1,
+  "sample_peak_dbfs": -3.12,
+  "active_from_s": 0.001,
+  "active_to_s": 21.99
+ },
+ "ONE_LINE_2C_STEM_2_FX.wav": {
+  "integrated_lufs": -18.2,
+  "true_peak_dbtp": 1.8,
+  "sample_peak_dbfs": 0.84,
+  "active_from_s": 0.05,
+  "active_to_s": 24.83
+ },
+ "ONE_LINE_2C_STEM_3_ENGINE.wav": {
+  "integrated_lufs": -28.8,
+  "true_peak_dbtp": -13.8,
+  "sample_peak_dbfs": -13.85,
+  "active_from_s": 0.611,
+  "active_to_s": 19.05
+ },
+ "ONE_LINE_2C_STEM_4_ROOMTONE.wav": {
+  "integrated_lufs": -38.0,
+  "true_peak_dbtp": -26.8,
+  "sample_peak_dbfs": -26.8,
+  "active_from_s": 22.028,
+  "active_to_s": 25.0
+ },
+ "limiter_gain_reduction_gt_0p5dB_share_of_10ms_windows": 0.0376,
+ "limiter_max_gain_reduction_db": -4.8,
+ "limiter_regions_gt_1p5dB": [
+  [
+   4.88,
+   5.11,
+   -3.0
+  ],
+  [
+   9.76,
+   10.02,
+   -4.8
+  ],
+  [
+   20.6,
+   20.84,
+   -4.7
+  ],
+  [
+   21.97,
+   22.1,
+   -2.4
+  ]
+ ]
+}
