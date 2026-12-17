@@ -10,6 +10,6 @@ Phase 3 is **formally closed** after the final interpolation QC (`qc/INTERP_QC_R
 | Phase 2 film, preserved | `../phase2_footage/renders/ONE_LINE_P2_FOOTAGE_1080x1920.mp4` | 79,050,673 | `802fd7490a4e127a14139687e76ca45b` |
 | Original final film, untouched | `final/one_line_superbike_final.mp4` | 47,052,349 | `8ccdd697145049f8d99342fd798afcab` |
 
-- Git tag: `phase3-camera-baseline`
+- Git: baseline commit `d8c0390` on `main`. The tag `phase3-camera-baseline` exists only in the session's local checkout: this session's GitHub access refused tag pushes (HTTP 403). The file and MD5 above are the authoritative record.
 - Code state: `v7` defaults `p3=1`, `sharp=6`, `smooth=1`
 - Sound: the 2C mix, bit-identical

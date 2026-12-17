@@ -1,6 +1,6 @@
 # Phase 3: camera choreography, motion and visual refinement
 
-**Phase 3 is closed.** The approved camera baseline is `renders/ONE_LINE_P3_CAMERA_BASELINE_APPROVED_1080x1920.mp4` (`BASELINE.md`, git tag `phase3-camera-baseline`). The final interpolation QC passed: `qc/INTERP_QC_REPORT.md`.
+**Phase 3 is closed.** The approved camera baseline is `renders/ONE_LINE_P3_CAMERA_BASELINE_APPROVED_1080x1920.mp4` (`BASELINE.md`; baseline commit `d8c0390`). The final interpolation QC passed: `qc/INTERP_QC_REPORT.md`.
 
 Start with `evaluation.md`, then watch `renders/COMPARE_P2_vs_P3_full.mp4`.
 
