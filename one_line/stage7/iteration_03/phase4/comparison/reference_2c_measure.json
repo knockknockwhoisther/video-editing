@@ -1,0 +1,23 @@
+{
+ "reference_2c": {
+  "integrated_lufs": -13.8,
+  "sample_peak_dbfs": -2.01,
+  "true_peak_dbtp": -2.0,
+  "rms400_p10": -24.2,
+  "rms400_p90": -11.9,
+  "dynamic_spread_db": 15.2
+ },
+ "review_reel_gain_db": {
+  "2C": -9.23,
+  "A": -3.46,
+  "B": 0.91,
+  "C": -3.65
+ },
+ "integrated_lufs": {
+  "2C": -13.77,
+  "A": -19.54,
+  "B": -23.91,
+  "C": -19.35
+ },
+ "note": "2C reference = the existing mastered 2C mix cut to the same three windows; the A/B/C proofs are post-master at their natural levels (no loudness matching)"
+}

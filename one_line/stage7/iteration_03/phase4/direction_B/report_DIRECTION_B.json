@@ -1,0 +1,317 @@
+{
+ "direction": "DIRECTION_B",
+ "files": {
+  "ONE_LINE_P4_DIRECTION_B_TIMELINE25s_PREMASTER_f32.wav": "c36542a5c45e82bbf68ddac2f47212a4",
+  "ONE_LINE_P4_DIRECTION_B_PROOF_PREMASTER_f32.wav": "adb6635800ae965744a4ce0e757133d1",
+  "ONE_LINE_P4_DIRECTION_B_PROOF_POSTMASTER_f32.wav": "80729d431d67bd3858417b50215a0f46",
+  "ONE_LINE_P4_DIRECTION_B_PROOF_1080x1920.mp4": "4fb82e1b444465d1cb6a7b4b738db468"
+ },
+ "bus_gains_db": {
+  "foley": -7.19,
+  "pulse": -7.19,
+  "piano": -7.19,
+  "space": -7.19,
+  "far": -7.19
+ },
+ "premaster": {
+  "integrated_lufs": -23.9,
+  "sample_peak_dbfs": -3.0,
+  "true_peak_dbtp": -3.0,
+  "rms400_p10": -44.2,
+  "rms400_p90": -24.3,
+  "dynamic_spread_db": 24.3
+ },
+ "postmaster": {
+  "integrated_lufs": -23.9,
+  "sample_peak_dbfs": -2.99,
+  "true_peak_dbtp": -2.98,
+  "rms400_p10": -44.4,
+  "rms400_p90": -24.3,
+  "dynamic_spread_db": 26.0
+ },
+ "master": {
+  "chain": "HPF 20 Hz (2nd order) -> 4x-oversampled look-ahead peak limiter, ceiling -1.0 dBTP, 2 ms look-ahead, 120 ms release; no compression, no EQ, no loudness target",
+  "max_gain_reduction_db": 0.0,
+  "windows_over_0p5db_pct": 0.0,
+  "safety_trim_db": -0.0
+ },
+ "sections_postmaster": [
+  {
+   "section": "P1 3.40-4.88 opening tail",
+   "rms_dbfs": -35.4,
+   "peak_dbfs": -13.3
+  },
+  {
+   "section": "P1 4.88-5.40 DROP",
+   "rms_dbfs": -22.4,
+   "peak_dbfs": -7.3
+  },
+  {
+   "section": "P1 5.40-7.40 FOLD",
+   "rms_dbfs": -30.0,
+   "peak_dbfs": -3.0
+  },
+  {
+   "section": "P2 12.00-12.30 corridor",
+   "rms_dbfs": -34.0,
+   "peak_dbfs": -12.1
+  },
+  {
+   "section": "P2 12.30-13.70 TIME RELIEF",
+   "rms_dbfs": -26.7,
+   "peak_dbfs": -6.1
+  },
+  {
+   "section": "P2 13.70-14.40 whip/THROTTLE",
+   "rms_dbfs": -37.5,
+   "peak_dbfs": -13.0
+  },
+  {
+   "section": "P3 19.10-20.60 cuts 1-5",
+   "rms_dbfs": -26.2,
+   "peak_dbfs": -4.3
+  },
+  {
+   "section": "P3 20.60-21.98 spine/pieces/ink",
+   "rms_dbfs": -31.8,
+   "peak_dbfs": -5.0
+  },
+  {
+   "section": "P3 21.98-23.90 LOCK/slate",
+   "rms_dbfs": -30.1,
+   "peak_dbfs": -6.1
+  }
+ ],
+ "timeline_events": [
+  {
+   "t": 3.1,
+   "bus": "space",
+   "gain_db": 0,
+   "dur": 4.3,
+   "what": "room tone (el10) under the page"
+  },
+  {
+   "t": 3.0,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 1.874,
+   "what": "the pen draws the red line onto the bike (el03), close and dry"
+  },
+  {
+   "t": 3.663,
+   "bus": "pulse",
+   "gain_db": 0,
+   "dur": 0.499,
+   "what": "chronograph tick on the beat"
+  },
+  {
+   "t": 4.884,
+   "bus": "piano",
+   "gain_db": 0,
+   "dur": 7.142,
+   "what": "DROP: motif note 1 (A2), the room opens into a 2.6 s hall"
+  },
+  {
+   "t": 4.884,
+   "bus": "space",
+   "gain_db": 0,
+   "dur": 5.742,
+   "what": "the hall's air (very low): scale by space, not by level"
+  },
+  {
+   "t": 5.34,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 0.047,
+   "what": "ONE letters set into the slot: three tiny type-set clicks"
+  },
+  {
+   "t": 5.06,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 5.192,
+   "what": "THE FOLD: real paper lift and fold (el01); its crease lands on the wall at 6.47"
+  },
+  {
+   "t": 6.48,
+   "bus": "piano",
+   "gain_db": 0,
+   "dur": 5.967,
+   "what": "motif note 2 (E3) as the wall stands"
+  },
+  {
+   "t": 6.72,
+   "bus": "pulse",
+   "gain_db": 0,
+   "dur": 3.217,
+   "what": "the clock returns at double time (8ths) into the chase"
+  },
+  {
+   "t": 11.75,
+   "bus": "pulse",
+   "gain_db": 0,
+   "dur": 3.217,
+   "what": "8th-note clock through the corridor"
+  },
+  {
+   "t": 11.75,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 3.842,
+   "what": "the line races: fast pen"
+  },
+  {
+   "t": 12.498,
+   "bus": "piano",
+   "gain_db": 0,
+   "dur": 5.028,
+   "what": "TIME RELIEF: silence, then motif note 3 (B3) hangs in the hall"
+  },
+  {
+   "t": 12.55,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 0.033,
+   "what": "slats: seven tiny paper flicks, falling"
+  },
+  {
+   "t": 12.908,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 0.14,
+   "what": "corners: the pen turns each corner, accelerating"
+  },
+  {
+   "t": 13.2,
+   "bus": "pulse",
+   "gain_db": 0,
+   "dur": 0.075,
+   "what": "catch-up: the clock restarts in 16ths"
+  },
+  {
+   "t": 13.68,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 0.112,
+   "what": "the whip: one fast pen flick"
+  },
+  {
+   "t": 13.95,
+   "bus": "pulse",
+   "gain_db": 0,
+   "dur": 0.075,
+   "what": "THROTTLE: one dry tick, no room at all"
+  },
+  {
+   "t": 14.0,
+   "bus": "far",
+   "gain_db": 0,
+   "dur": 4.742,
+   "what": "the engine, once, far away behind a wall (footage 720.9 s, LP 420 Hz)"
+  },
+  {
+   "t": 18.9,
+   "bus": "space",
+   "gain_db": 0,
+   "dur": 6.0,
+   "what": "room tone"
+  },
+  {
+   "t": 19.101,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 2.05,
+   "what": "cut 1: a real blade through card"
+  },
+  {
+   "t": 19.235,
+   "bus": "piano",
+   "gain_db": 0,
+   "dur": 3.45,
+   "what": "cut 1: motif note A2 - each cut reveals the next note"
+  },
+  {
+   "t": 19.924,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 2.6,
+   "what": "SPINE: the full drawn slice; then the room is silent"
+  },
+  {
+   "t": 20.684,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 0.12,
+   "what": "piece B: card slides away"
+  },
+  {
+   "t": 20.744,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 0.12,
+   "what": "piece D: card slides away"
+  },
+  {
+   "t": 20.804,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 0.12,
+   "what": "piece C: card slides away"
+  },
+  {
+   "t": 20.864,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 0.12,
+   "what": "piece A: card slides away"
+  },
+  {
+   "t": 21.215,
+   "bus": "piano",
+   "gain_db": 0,
+   "dur": 3.05,
+   "what": "ink fills: four soft notes A3 C#4 E4 B4 - the last one unresolved"
+  },
+  {
+   "t": 21.878,
+   "bus": "foley",
+   "gain_db": 0,
+   "dur": 1.88,
+   "what": "LOCK: a steel latch closes (el05)"
+  },
+  {
+   "t": 21.99,
+   "bus": "piano",
+   "gain_db": 0,
+   "dur": 5.45,
+   "what": "LOCK: resolution chord A-E-A-C# (felt piano)"
+  },
+  {
+   "t": 23.028,
+   "bus": "pulse",
+   "gain_db": 0,
+   "dur": 1.525,
+   "what": "slate: the last tick"
+  }
+ ],
+ "notes": "single mix-bus trim -7.19 dB applied equally to all buses so the pre-master peaks at -3 dBFS; no bus normalised alone",
+ "proof_map": {
+  "windows": [
+   [
+    3.4,
+    7.4
+   ],
+   [
+    12.0,
+    14.4
+   ],
+   [
+    19.1,
+    23.9
+   ]
+  ],
+  "slug_s": 0.4,
+  "tail_s": 0.38,
+  "proof_duration_s": 12.0
+ }
+}

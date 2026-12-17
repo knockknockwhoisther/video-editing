@@ -1,0 +1,25 @@
+{
+ "total_placements": 204,
+ "in_proof_windows": {
+  "tick": 39,
+  "ping": 41,
+  "riser": 2,
+  "reverse_impact": 7,
+  "sub_impact": 5,
+  "whoosh": 25,
+  "other": 6,
+  "crack": 8,
+  "shutter": 4
+ },
+ "whole_film": {
+  "tick": 68,
+  "ping": 54,
+  "riser": 4,
+  "reverse_impact": 8,
+  "sub_impact": 8,
+  "whoosh": 41,
+  "other": 7,
+  "crack": 10,
+  "shutter": 4
+ }
+}

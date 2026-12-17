@@ -1,0 +1,316 @@
+{
+ "direction": "DIRECTION_A",
+ "files": {
+  "ONE_LINE_P4_DIRECTION_A_TIMELINE25s_PREMASTER_f32.wav": "e86df811b9f934d9d91da153525e60f9",
+  "ONE_LINE_P4_DIRECTION_A_PROOF_PREMASTER_f32.wav": "91c9693bf4b640502418a16ea6af8dba",
+  "ONE_LINE_P4_DIRECTION_A_PROOF_POSTMASTER_f32.wav": "73a3d654ee322d986e2cd33d0633c3e4",
+  "ONE_LINE_P4_DIRECTION_A_PROOF_1080x1920.mp4": "5e583b0dbccf94cd744dd85f1e67acba"
+ },
+ "bus_gains_db": {
+  "engine": -0.88,
+  "choir": -0.88,
+  "pops": -0.88,
+  "after": -0.88
+ },
+ "premaster": {
+  "integrated_lufs": -19.5,
+  "sample_peak_dbfs": -3.0,
+  "true_peak_dbtp": -2.99,
+  "rms400_p10": -35.2,
+  "rms400_p90": -19.8,
+  "dynamic_spread_db": 19.8
+ },
+ "postmaster": {
+  "integrated_lufs": -19.5,
+  "sample_peak_dbfs": -3.82,
+  "true_peak_dbtp": -3.77,
+  "rms400_p10": -35.3,
+  "rms400_p90": -19.9,
+  "dynamic_spread_db": 20.0
+ },
+ "master": {
+  "chain": "HPF 20 Hz (2nd order) -> 4x-oversampled look-ahead peak limiter, ceiling -1.0 dBTP, 2 ms look-ahead, 120 ms release; no compression, no EQ, no loudness target",
+  "max_gain_reduction_db": 0.0,
+  "windows_over_0p5db_pct": 0.0,
+  "safety_trim_db": -0.0
+ },
+ "sections_postmaster": [
+  {
+   "section": "P1 3.40-4.88 opening tail",
+   "rms_dbfs": -33.2,
+   "peak_dbfs": -16.7
+  },
+  {
+   "section": "P1 4.88-5.40 DROP",
+   "rms_dbfs": -19.2,
+   "peak_dbfs": -7.5
+  },
+  {
+   "section": "P1 5.40-7.40 FOLD",
+   "rms_dbfs": -20.3,
+   "peak_dbfs": -8.0
+  },
+  {
+   "section": "P2 12.00-12.30 corridor",
+   "rms_dbfs": -21.4,
+   "peak_dbfs": -9.1
+  },
+  {
+   "section": "P2 12.30-13.70 TIME RELIEF",
+   "rms_dbfs": -26.2,
+   "peak_dbfs": -6.5
+  },
+  {
+   "section": "P2 13.70-14.40 whip/THROTTLE",
+   "rms_dbfs": -22.3,
+   "peak_dbfs": -3.8
+  },
+  {
+   "section": "P3 19.10-20.60 cuts 1-5",
+   "rms_dbfs": -20.5,
+   "peak_dbfs": -8.3
+  },
+  {
+   "section": "P3 20.60-21.98 spine/pieces/ink",
+   "rms_dbfs": -23.5,
+   "peak_dbfs": -4.7
+  },
+  {
+   "section": "P3 21.98-23.90 LOCK/slate",
+   "rms_dbfs": -26.9,
+   "peak_dbfs": -4.0
+  }
+ ],
+ "timeline_events": [
+  {
+   "t": 2.9,
+   "bus": "engine",
+   "gain_db": -4,
+   "dur": 1.374,
+   "what": "distant engine (footage 112.6 s) retuned A2->C3, LP 1.6 k, approaching"
+  },
+  {
+   "t": 2.9,
+   "bus": "choir",
+   "gain_db": -6,
+   "dur": 1.374,
+   "what": "choir C2+G2 fed by the distant engine: a drone, barely there"
+  },
+  {
+   "t": 4.784,
+   "bus": "engine",
+   "gain_db": -5,
+   "dur": 0.583,
+   "what": "el08 real throttle-opening attack, landing on DROP"
+  },
+  {
+   "t": 4.884,
+   "bus": "engine",
+   "gain_db": 0,
+   "dur": 2.566,
+   "what": "sustained engine: C (DROP) -> rises to E as the page folds up -> quickshift to D at the wall (6.47)"
+  },
+  {
+   "t": 6.475,
+   "bus": "pops",
+   "gain_db": -14,
+   "dur": 0.007,
+   "what": "the quickshift: one combustion pop inside the 45 ms cut"
+  },
+  {
+   "t": 4.884,
+   "bus": "choir",
+   "gain_db": -3,
+   "dur": 2.566,
+   "what": "choir C2 C3 G3 D4 driven by the engine"
+  },
+  {
+   "t": 11.6,
+   "bus": "engine",
+   "gain_db": 0,
+   "dur": 0.76,
+   "what": "engine at G (high rpm) through the corridor"
+  },
+  {
+   "t": 12.3,
+   "bus": "pops",
+   "gain_db": -9,
+   "dur": 0.365,
+   "what": "TIME RELIEF: engine decelerates into single firings (196 -> 9 /s)"
+  },
+  {
+   "t": 12.55,
+   "bus": "pops",
+   "gain_db": -11.0,
+   "dur": 0.007,
+   "what": "slat 0: one combustion"
+  },
+  {
+   "t": 12.31,
+   "bus": "choir",
+   "gain_db": -2,
+   "dur": 1.6,
+   "what": "suspension: G-C-D rung by one combustion, no other sound 12.74-12.94"
+  },
+  {
+   "t": 12.938,
+   "bus": "pops",
+   "gain_db": -10,
+   "dur": 0.843,
+   "what": "corners: one firing per corner, accelerating back to full rpm (catch-up 13.20 -> 13.70)"
+  },
+  {
+   "t": 13.55,
+   "bus": "engine",
+   "gain_db": 0,
+   "dur": 0.42,
+   "what": "the whip: full engine returns and passes R->L with a doppler fall"
+  },
+  {
+   "t": 13.95,
+   "bus": "engine",
+   "gain_db": 0,
+   "dur": 1.25,
+   "what": "THROTTLE head: close idle (el09), nothing else"
+  },
+  {
+   "t": 18.9,
+   "bus": "engine",
+   "gain_db": 0,
+   "dur": 1.704,
+   "what": "S7: engine on the limiter; each cut is an ignition cut, pitch steps G-A-C-D-E"
+  },
+  {
+   "t": 19.235,
+   "bus": "pops",
+   "gain_db": -12,
+   "dur": 0.007,
+   "what": "cut 1: backfire pop"
+  },
+  {
+   "t": 20.604,
+   "bus": "pops",
+   "gain_db": -6,
+   "dur": 0.01,
+   "what": "SPINE / RELEASE: total ignition cut, one deep combustion"
+  },
+  {
+   "t": 20.604,
+   "bus": "choir",
+   "gain_db": -2,
+   "dur": 1.2,
+   "what": "the release rings C-C-E from that one combustion"
+  },
+  {
+   "t": 20.684,
+   "bus": "pops",
+   "gain_db": -15,
+   "dur": 0.005,
+   "what": "piece B: exhaust pop, panned"
+  },
+  {
+   "t": 20.744,
+   "bus": "pops",
+   "gain_db": -15,
+   "dur": 0.005,
+   "what": "piece D: exhaust pop, panned"
+  },
+  {
+   "t": 20.804,
+   "bus": "pops",
+   "gain_db": -15,
+   "dur": 0.005,
+   "what": "piece C: exhaust pop, panned"
+  },
+  {
+   "t": 20.864,
+   "bus": "pops",
+   "gain_db": -15,
+   "dur": 0.005,
+   "what": "piece A: exhaust pop, panned"
+  },
+  {
+   "t": 21.215,
+   "bus": "choir",
+   "gain_db": -3,
+   "dur": 0.8,
+   "what": "ink fill 1: one firing rings C4"
+  },
+  {
+   "t": 21.335,
+   "bus": "choir",
+   "gain_db": -3,
+   "dur": 0.8,
+   "what": "ink fill 2: one firing rings E4"
+  },
+  {
+   "t": 21.455,
+   "bus": "choir",
+   "gain_db": -3,
+   "dur": 0.8,
+   "what": "ink fill 3: one firing rings G4"
+  },
+  {
+   "t": 21.575,
+   "bus": "choir",
+   "gain_db": -3,
+   "dur": 0.8,
+   "what": "ink fill 4: one firing rings D5"
+  },
+  {
+   "t": 21.808,
+   "bus": "after",
+   "gain_db": 0,
+   "dur": 0.73,
+   "what": "LOCK: the real ignition-off of el09 (engine dies on the lock)"
+  },
+  {
+   "t": 21.978,
+   "bus": "choir",
+   "gain_db": -6,
+   "dur": 3.6,
+   "what": "LOCK cadence: C2 C3 G3 C4 E4 rung once by the engine, ringing ~3 s"
+  },
+  {
+   "t": 22.528,
+   "bus": "after",
+   "gain_db": 0,
+   "dur": 3.3,
+   "what": "exhaust cooling ticks (el07), very low"
+  },
+  {
+   "t": 23.028,
+   "bus": "after",
+   "gain_db": 0,
+   "dur": 0.124,
+   "what": "slate: one cooling tick lands with the type"
+  },
+  {
+   "t": 22.028,
+   "bus": "after",
+   "gain_db": 0,
+   "dur": 6.0,
+   "what": "room (el10), barely"
+  }
+ ],
+ "notes": "single mix-bus trim -0.88 dB applied equally to all buses so the pre-master peaks at -3 dBFS (headroom); no bus normalised alone",
+ "proof_map": {
+  "windows": [
+   [
+    3.4,
+    7.4
+   ],
+   [
+    12.0,
+    14.4
+   ],
+   [
+    19.1,
+    23.9
+   ]
+  ],
+  "slug_s": 0.4,
+  "tail_s": 0.38,
+  "proof_duration_s": 12.0
+ }
+}
