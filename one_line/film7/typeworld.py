@@ -282,6 +282,83 @@ def camera(t):
     return Cam.look(ip(t) + np.array([0.0, 0.0, -g]), it(t), float(ir(t)), float(if_(t)))
 
 
+
+# ------------------------------------------------------------------ Iteration 5 premium experiments (S7V keys)
+# P1 "stage=LIT": THROTTLE is staged like a product shot: a pool of warm light comes up on the black floor as the word
+#   stands, and a low key light behind the word throws long, softening shadows toward the lens; the light swings
+#   slowly while the camera tracks, so the shadows rake across the floor.  It goes down as the camera enters the O.
+# P2 "lline=ON": the red line is a light source: it throws red light on the floor around its head and on the lower
+#   faces of the letters it passes.
+def _key_light(t):
+    a = math.radians(-128.0 + 26.0 * seg(t, 14.0, 17.2, ease_io))      # azimuth in the floor plane (x, z)
+    return np.array([math.cos(a), 0.62, math.sin(a)])
+
+
+def _radial_paint(cx_, cy_, r, col, a0, stops=(0.0, 0.55, 1.0), alphas=(1.0, 0.45, 0.0)):
+    cols = [skia.Color4f(*map(float, col), float(a0 * k)).toColor() for k in alphas]
+    p = skia.Paint(AntiAlias=True)
+    p.setShader(skia.GradientShader.MakeRadial(skia.Point(float(cx_), float(cy_)), float(r), cols, list(stops)))
+    return p
+
+
+def _rect(x0, y0, x1, y1):
+    q = skia.Path(); q.addRect(skia.Rect.MakeLTRB(x0, y0, x1, y1)); return q
+
+
+def stage_items(t, gl):
+    import sky7
+    out = []
+    up = seg(t, 13.95, 14.75, ease_io) * (1 - seg(t, 16.75, 17.25, ease_io))
+    if up <= 0:
+        return out
+    # the pool: a wide ellipse of warm light on the floor, centred on the word, brighter just in front of it
+    pool = _radial_paint(3300.0, 700.0, 4300.0, (0.52, 0.50, 0.47), 0.85 * up, stops=(0.0, 0.62, 0.80, 1.0), alphas=(1.0, 0.72, 0.22, 0.0))
+    m = skia.Matrix(); m.setScale(1.0, 0.42, 3300.0, 700.0)
+    pool.setShader(pool.getShader().makeWithLocalMatrix(m))
+    out.append(page7.FloorPath(wl.PAGE, _rect(-4000, -4000, 11000, 6000), pool, order=0))
+    L = _key_light(t)
+    for i, (ch, path, x, aw) in enumerate(gl):
+        pl, th = letter_plane(i, t)
+        if th < 2:
+            continue
+        mtx = sky7.shadow_matrix(pl, L)
+        sp = skia.Path(); path.transform(mtx, sp)
+        b = path.computeTightBounds()
+        base = mtx.mapXY(b.centerX(), b.bottom()); tip = mtx.mapXY(b.centerX(), b.top())
+        paint = skia.Paint(AntiAlias=True)
+        paint.setShader(skia.GradientShader.MakeLinear(
+            [skia.Point(base.x(), base.y()), skia.Point(tip.x(), tip.y())],
+            [skia.Color4f(0.0, 0.0, 0.0, float(0.92 * up)).toColor(), skia.Color4f(0.0, 0.0, 0.0, 0.0).toColor()]))
+        paint.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 7.0))
+        out.append(sky7.ShadowPath(wl.PAGE, sp, paint, order=0))
+        # contact: a tight dark line where the letter meets the lit floor
+        cp = _rect(b.left() - 10, -18, b.right() + 10, 46)
+        out.append(sky7.ShadowPath(wl.PAGE, skia.Op(cp, _rect(-1e5, -1e5, 1e5, 1e5), skia.PathOp.kIntersect_PathOp),
+                                   fill((0, 0, 0), 0.55 * up * min(1.0, th / 90.0), blur=8.0), order=0))
+    return out
+
+
+def line_light_items(t, gl, lp, sh):
+    out = []
+    if t < 13.9:
+        return out
+    hx, hy, hz = lp.at(sh)
+    a = 1 - seg(t, 17.0, 17.4)
+    if a <= 0:
+        return out
+    out.append(page7.FloorPath(wl.PAGE, _rect(hx - 1400, -hz - 1400, hx + 1400, -hz + 1400),
+                               _radial_paint(hx, -hz, 1100.0, (0.85, 0.05, 0.20), 0.30 * a), order=0))
+    if hz < 900 and hy > -300:                      # the head runs on the floor in front of the word
+        for i, (ch, path, x, aw) in enumerate(gl):
+            pl, th = letter_plane(i, t)
+            b = path.computeTightBounds()
+            if th < 20 or b.right() < hx - 1500 or b.left() > hx + 1500:
+                continue
+            k = clamp01(1 - (abs(hz) - 150) / 900.0) * a
+            out.append(PlanePath(pl.offset(-1.0), path, _radial_paint(hx, 0.0, 950.0, (0.95, 0.10, 0.25), 0.30 * k),
+                                 order=-0.7))
+    return out
+
 # ------------------------------------------------------------------ scene
 def _frame(t):
     cam = camera(t)
@@ -296,6 +373,9 @@ def _frame(t):
         else:
             items += co.exit_items(WINDOW, t, split=True)
     gl, _ = exp_c.glyphs()
+    import v7
+    if v7.on("stage", "LIT"):
+        items = items[:0] + stage_items(t, gl) + items     # the pool under the grid rules; shadows over them
     items += plan_items(t, gl)
     for i, (ch, path, x, a) in enumerate(gl):
         pl, th = letter_plane(i, t)
@@ -342,6 +422,8 @@ def _frame(t):
     if climb_here:
         items += light7.core_items(lp, 0.0, s_climb, 12.0, (1, 0, 0), -4, chunk=400.0)
     items += line_items(lp, s_climb - 1, sh, 34.0, RED, normals=None, chunk=220.0, order=-5, alpha=0.25, blur=12)
+    if v7.on("lline", "ON"):
+        items += line_light_items(t, gl, lp, sh)
     return light7.bloom(corridor_frame.render_black(cam, items, fog=fog, strength=0.34), 0.7)
 
 

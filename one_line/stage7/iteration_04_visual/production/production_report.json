@@ -1,0 +1,108 @@
+{
+ "verify": {
+  "100": {
+   "used": "iteration_03/phase3_camera/frames/film_p3/00100.png",
+   "identical": true
+  },
+  "260": {
+   "used": "iteration_04_visual/experiments/frames/X4_chase_arc/00260.png",
+   "identical": true
+  },
+  "350": {
+   "used": "iteration_03/phase3_camera/frames/film_p3/00350.png",
+   "identical": true
+  },
+  "500": {
+   "used": "iteration_04_visual/experiments/frames/X1_throttle_ramp/00500.png",
+   "identical": true
+  },
+  "530": {
+   "used": "iteration_04_visual/experiments/frames/X5_counter_settle/00530.png",
+   "identical": true
+  },
+  "560": {
+   "used": "iteration_04_visual/experiments/frames/X5_counter_settle/00560.png",
+   "identical": true
+  },
+  "651": {
+   "used": "iteration_03/phase3_camera/frames/film_p3/00651.png",
+   "identical": true
+  },
+  "655": {
+   "used": "iteration_03/phase3_camera/frames/film_p3/00655.png",
+   "identical": true
+  },
+  "670": {
+   "used": "iteration_03/phase3_camera/frames/film_p3/00670.png",
+   "identical": true
+  },
+  "700": {
+   "used": "iteration_03/phase3_camera/frames/film_p3/00700.png",
+   "identical": true
+  }
+ },
+ "output": "iteration_04_visual/production/ONE_LINE_IT4_VISUAL_1080x1920.mp4",
+ "output_md5": "01f3f2336219f7e2b411656290782f28",
+ "probe": {
+  "programs": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "nb_read_frames": "750"
+   },
+   {
+    "codec_name": "aac",
+    "nb_read_frames": "1172"
+   }
+  ],
+  "format": {
+   "duration": "25.000000"
+  }
+ },
+ "protected": {
+  "phase3_approved_mp4": "06c4e8b48cb26097eccdf00c6c0f3d1f",
+  "mix_2c_wav": "09690bf22e20ba4ddb2fa77c1eeadfbf"
+ },
+ "sources": [
+  [
+   "phase3",
+   0,
+   239
+  ],
+  [
+   "X4",
+   240,
+   293
+  ],
+  [
+   "phase3",
+   294,
+   414
+  ],
+  [
+   "X1",
+   415,
+   521
+  ],
+  [
+   "fresh",
+   522,
+   522
+  ],
+  [
+   "X5",
+   523,
+   576
+  ],
+  [
+   "fresh",
+   577,
+   650
+  ],
+  [
+   "phase3",
+   651,
+   749
+  ]
+ ]
+}

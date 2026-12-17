@@ -226,6 +226,37 @@ def kerf_band(kind, v, w):
     p = skia.Path(); p.addRect(skia.Rect.MakeLTRB(-3000, v - w, 4000, v + w)); return p
 
 
+# ------------------------------------------------------------------ Iteration 5 experiment P3 (S7V "s7print=ON")
+# The four pieces are physical prints: a soft key light from behind the camera, high and to the left, casts each
+# print's shadow onto the paper (scr_plane(9000)).  Prints at different depths throw shadows at different offsets
+# (depth you can read), the shadows breathe as the camera orbits (true parallax, they are projected, not offset in
+# 2D), and they tighten and vanish as the prints converge and land (3.28-3.56).
+PAPER_D = 4300.0           # the shadow-catching plane: just behind the deepest print (the paper reads as one surface)
+L_PRINT = np.array([0.07, 0.11, 1.0]) / np.linalg.norm([0.07, 0.11, 1.0])
+
+
+def print_shadow(pl, path, dd, d, R, conv_):
+    gp = scr_plane(PAPER_D)
+    k9 = PAPER_D / F
+
+    def S(x, y):
+        P = pl.point(x, y)
+        Q = P + L_PRINT * (PAPER_D - P[2]) / L_PRINT[2]
+        r = Q - gp.O
+        return np.array([r @ gp.ex / (gp.ex @ gp.ex), r @ gp.ey / (gp.ey @ gp.ey)])
+    o, a, b = S(0, 0), S(1, 0), S(0, 1)
+    m = skia.Matrix()
+    m.setAll(float(a[0] - o[0]), float(b[0] - o[0]), float(o[0]), float(a[1] - o[1]), float(b[1] - o[1]), float(o[1]),
+             0.0, 0.0, 1.0)
+    sp = skia.Path(); path.transform(m, sp)
+    land = 1 - conv_
+    al = 0.26 * seg(d, R + 0.10, R + 0.40) * land
+    if al <= 0.003:
+        return []
+    blur = (2.0 + 9.0 * (PAPER_D - dd) / 2800.0) * (0.4 + 0.6 * land)
+    return [PlanePath(gp.offset(-1.0), sp, fill(INK, al, blur=blur), order=-8.0, fog=False)]
+
+
 SLIP = 9.0
 
 
@@ -301,9 +332,11 @@ def items(d, t, mark, paths, cs):
         dd = DH + (SHARDS[kk] - DH) * u
         pl = scr_plane(dd)
         th = 60.0 * min(1.0, u) * (1 - conv_)
+        if v7.on("s7print", "ON"):
+            out += print_shadow(pl, paths[kk], dd, d, R, conv_)
         if th > 0.5:
             out.append(Extruded(pl, paths[kk], th, {"img": img, "rect": rect}, SIDE * 0.9, order=-9.5, fog=False,
-                                edge=(INK, 1.4 * dd / F)))
+                                edge=((0.985, 0.975, 0.95), 2.4 * dd / F) if v7.on("s7print", "ON") else (INK, 1.4 * dd / F)))
         else:
             out.append(PlaneImage(pl, img, rect, clip=paths[kk], order=-9.5, fog=False))
         # each print turns to its own moment of the race

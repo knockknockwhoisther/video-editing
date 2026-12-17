@@ -13,3 +13,10 @@ source/footage/superbike_footage_1920x804.mp4
 .env
 .env.*
 review_packages/*.zip
+
+# Iteration 4 production PNGs (large, regenerable)
+one_line/stage7/iteration_04_visual/production/fresh/
+one_line/stage7/iteration_04_visual/production/verify/
+
+# Iteration 5 experiment PNGs
+one_line/stage7/iteration_05_premium/experiments/frames/
