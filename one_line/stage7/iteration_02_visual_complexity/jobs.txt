@@ -1,0 +1,12 @@
+sky_A|sky=A|5.9|8.4
+sky_C|sky=C|5.9|8.4
+crest_A|crest=A|12.3|13.6
+crest_B|crest=B|12.3|13.6
+crest_C|crest=C|12.3|13.6
+crest_iter1|crest=0,corr=0,line=0,sky=0,shard=0|12.3|13.6
+corr_A|corr=A,crest=0|9.9|12.6
+corr_B|corr=B,crest=0|9.9|12.6
+corr_C|corr=C,crest=0|9.9|12.6
+shard_A|shard=A|19.3|22.3
+shard_B|shard=B|19.3|22.3
+open_fix|sky=A|0.0|1.2

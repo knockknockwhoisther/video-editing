@@ -1,0 +1,5 @@
+sky_D|sky=D|4.9|8.4
+crest_B2|crest=B2|12.3|13.6
+sky_D3|sky=D|4.9|8.4
+corr_B2|corr=B2,crest=0|9.9|12.6
+shard_C|shard=C|19.3|22.3

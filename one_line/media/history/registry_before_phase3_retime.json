@@ -1,0 +1,1346 @@
+{
+ "about": "ONE LINE source-media registry. See one_line/_lib/media.py.",
+ "logical_space": {
+  "width": 640,
+  "height": 268,
+  "fps": 24,
+  "note": "windows, source times and tracking data in the code are in this space"
+ },
+ "default_media": "MEDIA_SRC",
+ "media": {
+  "MEDIA_SRC": {
+   "path": "source/footage/superbike_footage_640x268.mp4",
+   "width": 640,
+   "height": 268,
+   "fps": 24.0,
+   "duration": 913.008617,
+   "codec": "h264 Main",
+   "bitrate": 215255,
+   "colour": "bt709",
+   "sha256": "9e915310ced6370a78130df6e186cc8d236bb53893212cf193f6b08a08c77b80",
+   "offset_s": 0.0,
+   "scale_to_logical": 1.0,
+   "note": "original source (read-only)"
+  },
+  "MEDIA_SRC_1080": {
+   "path": "source/footage/superbike_footage_1920x804.mp4",
+   "width": 1920,
+   "height": 804,
+   "fps": 24.0,
+   "duration": 913.096735,
+   "codec": "h264 High",
+   "bitrate": 1778969,
+   "colour": "bt709",
+   "sha256": "02cbbef09347e5e7aab0c3429655b212a732ea7f932f1bf58b1288c01a734cd6",
+   "offset_s": 0.041666666666666664,
+   "scale_to_logical": 3.0,
+   "offset_evidence": [
+    [
+     47.0,
+     1,
+     1.44
+    ],
+    [
+     246.0,
+     1,
+     1.16
+    ],
+    [
+     280.0,
+     1,
+     1.58
+    ],
+    [
+     490.0,
+     1,
+     1.58
+    ],
+    [
+     619.0,
+     1,
+     1.76
+    ],
+    [
+     666.0,
+     1,
+     1.05
+    ],
+    [
+     720.0,
+     1,
+     1.15
+    ],
+    [
+     880.0,
+     1,
+     1.26
+    ]
+   ],
+   "note": "48FILMZ 1080p upload (same footage as MEDIA_SRC, 3x resolution)"
+  }
+ },
+ "shots": {
+  "SHOT_043.6-048.4": {
+   "window": [
+    43.6,
+    48.4
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "corridor.WALL_CLIPS[3]; exp_c.CLIPS[2] (typeworld); sky7.HT_CLIP (defined, not used by sky F)",
+   "sequences": [
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "segments": [
+    [
+     9.0,
+     12.93
+    ],
+    [
+     14.67,
+     18.93
+    ]
+   ],
+   "usages": [
+    {
+     "site": "corridor.py:137",
+     "what": "S4 corridor walls (perspective image planes, black world)",
+     "segments": [
+      [
+       9.0,
+       12.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:18",
+     "what": "S5 THROTTLE letters: footage faces on extruded type (main pass)",
+     "segments": [
+      [
+       14.67,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:17",
+     "what": "S5 THROTTLE letters: footage faces on extruded type + glass-floor reflection",
+     "segments": [
+      [
+       14.77,
+       17.33
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_112.0-116.8": {
+   "window": [
+    112.0,
+    116.8
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "corridor.EXIT_L, corridor.EXIT_R (also via crest7); exp_c.CLIPS[7] (typeworld)",
+   "sequences": [
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "segments": [
+    [
+     9.0,
+     13.47
+    ],
+    [
+     15.43,
+     16.5
+    ],
+    [
+     17.5,
+     18.93
+    ]
+   ],
+   "usages": [
+    {
+     "site": "corridor.py:117",
+     "what": "S4 exit window (portrait, left: one rider)",
+     "segments": [
+      [
+       9.0,
+       12.43
+      ]
+     ]
+    },
+    {
+     "site": "crest7.py:157",
+     "what": "S4-S5 TIME RELIEF: exit window under the staircase (left half)",
+     "segments": [
+      [
+       12.43,
+       13.47
+      ]
+     ]
+    },
+    {
+     "site": "crest7.py:160",
+     "what": "S4-S5 TIME RELIEF: exit window under the staircase (right half)",
+     "segments": [
+      [
+       12.43,
+       13.47
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:17",
+     "what": "S5 THROTTLE letters: footage faces on extruded type + glass-floor reflection",
+     "segments": [
+      [
+       15.43,
+       16.47
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:18",
+     "what": "S5 THROTTLE letters: footage faces on extruded type (main pass)",
+     "segments": [
+      [
+       15.47,
+       16.5
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_127.6-131.2": {
+   "window": [
+    127.6,
+    131.2
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "paper.FIGS[6]; corridor.WALL_CLIPS[9]",
+   "sequences": [
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "segments": [
+    [
+     5.07,
+     8.07
+    ],
+    [
+     8.17,
+     10.3
+    ],
+    [
+     10.7,
+     12.93
+    ]
+   ],
+   "usages": [
+    {
+     "site": "paper.py:248",
+     "what": "S1-S3 standing figure panels on the paper floor (perspective image planes)",
+     "segments": [
+      [
+       5.07,
+       8.07
+      ],
+      [
+       8.17,
+       9.8
+      ]
+     ]
+    },
+    {
+     "site": "corridor.py:137",
+     "what": "S4 corridor walls (perspective image planes, black world)",
+     "segments": [
+      [
+       9.0,
+       10.3
+      ],
+      [
+       10.7,
+       12.93
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_244.0-248.6": {
+   "window": [
+    244.0,
+    248.6
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "paper.FIGS[5]; corridor.WALL_CLIPS[2]; exp_c.CLIPS[0], CLIPS[1]",
+   "sequences": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "segments": [
+    [
+     5.07,
+     7.73
+    ],
+    [
+     7.83,
+     12.93
+    ],
+    [
+     14.07,
+     17.23
+    ],
+    [
+     17.5,
+     18.93
+    ]
+   ],
+   "usages": [
+    {
+     "site": "paper.py:248",
+     "what": "S1-S3 standing figure panels on the paper floor (perspective image planes)",
+     "segments": [
+      [
+       5.07,
+       7.73
+      ],
+      [
+       7.83,
+       9.8
+      ]
+     ]
+    },
+    {
+     "site": "corridor.py:137",
+     "what": "S4 corridor walls (perspective image planes, black world)",
+     "segments": [
+      [
+       9.0,
+       12.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:18",
+     "what": "S5 THROTTLE letters: footage faces on extruded type (main pass)",
+     "segments": [
+      [
+       14.07,
+       17.23
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:17",
+     "what": "S5 THROTTLE letters: footage faces on extruded type + glass-floor reflection",
+     "segments": [
+      [
+       14.37,
+       17.23
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_279.2-281.6": {
+   "window": [
+    279.2,
+    281.6
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "paper.FIGS[0]",
+   "sequences": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "segments": [
+    [
+     4.87,
+     6.97
+    ],
+    [
+     7.03,
+     9.8
+    ]
+   ],
+   "usages": [
+    {
+     "site": "paper.py:248",
+     "what": "S1-S3 standing figure panels on the paper floor (perspective image planes)",
+     "segments": [
+      [
+       4.87,
+       6.97
+      ],
+      [
+       7.03,
+       9.8
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_449.4-450.0": {
+   "window": [
+    449.4,
+    450.0
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "paper.FIGS[7]; corridor.WALL_CLIPS[8]; exp_c.CLIPS[3]; exp_d.FOOT['C']",
+   "sequences": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "segments": [
+    [
+     5.1,
+     8.23
+    ],
+    [
+     8.4,
+     12.93
+    ],
+    [
+     14.83,
+     18.93
+    ],
+    [
+     20.93,
+     21.9
+    ]
+   ],
+   "usages": [
+    {
+     "site": "paper.py:248",
+     "what": "S1-S3 standing figure panels on the paper floor (perspective image planes)",
+     "segments": [
+      [
+       5.1,
+       8.23
+      ],
+      [
+       8.4,
+       9.8
+      ]
+     ]
+    },
+    {
+     "site": "corridor.py:137",
+     "what": "S4 corridor walls (perspective image planes, black world)",
+     "segments": [
+      [
+       9.0,
+       12.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:18",
+     "what": "S5 THROTTLE letters: footage faces on extruded type (main pass)",
+     "segments": [
+      [
+       14.83,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:17",
+     "what": "S5 THROTTLE letters: footage faces on extruded type + glass-floor reflection",
+     "segments": [
+      [
+       14.93,
+       17.33
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "cut7.py:304",
+     "what": "S7 the four logo pieces as footage prints (each its own clip)",
+     "segments": [
+      [
+       20.93,
+       21.9
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_488.0-490.6": {
+   "window": [
+    488.0,
+    490.6
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "mark.HERO (used by mark, forge7, cut7); typeworld.FINAL; corridor.WALL_CLIPS[0]",
+   "sequences": [
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "segments": [
+    [
+     9.0,
+     12.93
+    ],
+    [
+     16.2,
+     21.9
+    ]
+   ],
+   "usages": [
+    {
+     "site": "corridor.py:137",
+     "what": "S4 corridor walls (perspective image planes, black world)",
+     "segments": [
+      [
+       9.0,
+       12.93
+      ]
+     ]
+    },
+    {
+     "site": "typeworld.py:261",
+     "what": "S5-S6 the next racing shot seen through the counter, then full frame",
+     "segments": [
+      [
+       16.2,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "mark.py:144",
+     "what": "S6-S7 full-frame hero plate at the C->D seam",
+     "segments": [
+      [
+       18.93,
+       19.27
+      ]
+     ]
+    },
+    {
+     "site": "cut7.py:262",
+     "what": "S7 CUT: lifted / slipped cut regions",
+     "segments": [
+      [
+       19.23,
+       20.73
+      ]
+     ]
+    },
+    {
+     "site": "cut7.py:252",
+     "what": "S7 CUT: full-frame hero plate, region being cut",
+     "segments": [
+      [
+       19.23,
+       20.73
+      ]
+     ]
+    },
+    {
+     "site": "cut7.py:253",
+     "what": "S7 CUT: full-frame hero plate, remainder",
+     "segments": [
+      [
+       19.23,
+       20.73
+      ]
+     ]
+    },
+    {
+     "site": "cut7.py:277",
+     "what": "S7 CUT: release (falling off-cuts)",
+     "segments": [
+      [
+       20.67,
+       20.8
+      ]
+     ]
+    },
+    {
+     "site": "cut7.py:283",
+     "what": "S7 CUT: falling pieces / separating prints",
+     "segments": [
+      [
+       20.7,
+       21.5
+      ]
+     ]
+    },
+    {
+     "site": "mark.py:263",
+     "what": "S7 pieces drawn as extruded prints (footage face)",
+     "segments": [
+      [
+       20.7,
+       21.87
+      ]
+     ]
+    },
+    {
+     "site": "cut7.py:297",
+     "what": "S7 CUT: separating prints (dimmed)",
+     "segments": [
+      [
+       20.7,
+       20.9
+      ],
+      [
+       21.87,
+       21.9
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_617.6-622.0": {
+   "window": [
+    617.6,
+    622.0
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "paper.FIGS[1]; corridor.WALL_CLIPS[6]; exp_c.CLIPS[6]",
+   "sequences": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "segments": [
+    [
+     5.03,
+     7.17
+    ],
+    [
+     7.23,
+     12.93
+    ],
+    [
+     15.27,
+     16.6
+    ],
+    [
+     17.5,
+     18.93
+    ]
+   ],
+   "usages": [
+    {
+     "site": "paper.py:248",
+     "what": "S1-S3 standing figure panels on the paper floor (perspective image planes)",
+     "segments": [
+      [
+       5.03,
+       7.17
+      ],
+      [
+       7.23,
+       9.8
+      ]
+     ]
+    },
+    {
+     "site": "corridor.py:137",
+     "what": "S4 corridor walls (perspective image planes, black world)",
+     "segments": [
+      [
+       9.0,
+       12.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:17",
+     "what": "S5 THROTTLE letters: footage faces on extruded type + glass-floor reflection",
+     "segments": [
+      [
+       15.27,
+       16.57
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:18",
+     "what": "S5 THROTTLE letters: footage faces on extruded type (main pass)",
+     "segments": [
+      [
+       15.3,
+       16.6
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_630.0-636.0": {
+   "window": [
+    630.0,
+    636.0
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "paper.FIGS[3]; corridor.WALL_CLIPS[1]; exp_c.CLIPS[4]; exp_d.FOOT['A']",
+   "sequences": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "segments": [
+    [
+     5.07,
+     7.47
+    ],
+    [
+     7.5,
+     12.93
+    ],
+    [
+     14.97,
+     18.93
+    ],
+    [
+     20.97,
+     21.9
+    ]
+   ],
+   "usages": [
+    {
+     "site": "paper.py:248",
+     "what": "S1-S3 standing figure panels on the paper floor (perspective image planes)",
+     "segments": [
+      [
+       5.07,
+       7.47
+      ],
+      [
+       7.5,
+       9.8
+      ]
+     ]
+    },
+    {
+     "site": "corridor.py:137",
+     "what": "S4 corridor walls (perspective image planes, black world)",
+     "segments": [
+      [
+       9.0,
+       12.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:18",
+     "what": "S5 THROTTLE letters: footage faces on extruded type (main pass)",
+     "segments": [
+      [
+       14.97,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:17",
+     "what": "S5 THROTTLE letters: footage faces on extruded type + glass-floor reflection",
+     "segments": [
+      [
+       15.0,
+       17.33
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "cut7.py:304",
+     "what": "S7 the four logo pieces as footage prints (each its own clip)",
+     "segments": [
+      [
+       20.97,
+       21.9
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_649.6-650.6": {
+   "window": [
+    649.6,
+    650.6
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "corridor.WALL_CLIPS[7]",
+   "sequences": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "segments": [
+    [
+     9.0,
+     12.93
+    ]
+   ],
+   "usages": [
+    {
+     "site": "corridor.py:137",
+     "what": "S4 corridor walls (perspective image planes, black world)",
+     "segments": [
+      [
+       9.0,
+       12.93
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_664.8-672.0": {
+   "window": [
+    664.8,
+    672.0
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "exp_a.SA, exp_a.SZ (page photo, loupe, insets, bike matte; tracking data trk666_*)",
+   "sequences": [
+    "S1",
+    "S2"
+   ],
+   "segments": [
+    [
+     0.0,
+     4.73
+    ],
+    [
+     6.0,
+     6.5
+    ]
+   ],
+   "usages": [
+    {
+     "site": "paper.py:272",
+     "what": "S1 page photograph FIG. 1 (flat image plane on the page; dive camera)",
+     "segments": [
+      [
+       0.0,
+       4.73
+      ],
+      [
+       6.0,
+       6.5
+      ]
+     ]
+    },
+    {
+     "site": "paper.py:275",
+     "what": "S1 bike cut-out (matte vs clean plate) re-laid over the line",
+     "segments": [
+      [
+       0.63,
+       3.77
+      ]
+     ]
+    },
+    {
+     "site": "page7.py:121",
+     "what": "S1 loupe: magnified crop following the tracked contact patch",
+     "segments": [
+      [
+       0.63,
+       4.13
+      ]
+     ]
+    },
+    {
+     "site": "page7.py:201",
+     "what": "S1 frame-by-frame insets (cropped enlargements on elbow leaders)",
+     "segments": [
+      [
+       1.47,
+       1.6
+      ],
+      [
+       2.1,
+       2.23
+      ],
+      [
+       2.7,
+       2.83
+      ],
+      [
+       3.3,
+       3.43
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_666.0-674.0": {
+   "window": [
+    666.0,
+    674.0
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "paper.FIGS[2]; corridor.WALL_CLIPS[4]; exp_d.FOOT['D']",
+   "sequences": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S7"
+   ],
+   "segments": [
+    [
+     5.03,
+     7.37
+    ],
+    [
+     7.4,
+     12.93
+    ],
+    [
+     20.87,
+     21.9
+    ]
+   ],
+   "usages": [
+    {
+     "site": "paper.py:248",
+     "what": "S1-S3 standing figure panels on the paper floor (perspective image planes)",
+     "segments": [
+      [
+       5.03,
+       7.37
+      ],
+      [
+       7.4,
+       9.8
+      ]
+     ]
+    },
+    {
+     "site": "corridor.py:137",
+     "what": "S4 corridor walls (perspective image planes, black world)",
+     "segments": [
+      [
+       9.0,
+       9.7
+      ],
+      [
+       9.77,
+       12.93
+      ]
+     ]
+    },
+    {
+     "site": "cut7.py:304",
+     "what": "S7 the four logo pieces as footage prints (each its own clip)",
+     "segments": [
+      [
+       20.87,
+       21.9
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_719.0-724.4": {
+   "window": [
+    719.0,
+    724.4
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "exp_b.CLIP_P = portal.CLIP_P (FIG. 10 / visor portal)",
+   "sequences": [
+    "S2",
+    "S3"
+   ],
+   "segments": [
+    [
+     5.1,
+     9.8
+    ]
+   ],
+   "usages": [
+    {
+     "site": "paper.py:307",
+     "what": "S2-S3 FIG. 10 panel -> visor portal (camera dives through it)",
+     "segments": [
+      [
+       5.1,
+       9.8
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  },
+  "SHOT_753.4-754.6": {
+   "window": [
+    753.4,
+    754.6
+   ],
+   "media": "MEDIA_SRC_1080",
+   "code": "paper.FIGS[4]; corridor.WALL_CLIPS[5]; exp_c.CLIPS[5]; exp_d.FOOT['B']",
+   "sequences": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "segments": [
+    [
+     5.07,
+     7.6
+    ],
+    [
+     7.67,
+     12.93
+    ],
+    [
+     15.13,
+     17.27
+    ],
+    [
+     17.5,
+     18.93
+    ],
+    [
+     20.83,
+     21.9
+    ]
+   ],
+   "usages": [
+    {
+     "site": "paper.py:248",
+     "what": "S1-S3 standing figure panels on the paper floor (perspective image planes)",
+     "segments": [
+      [
+       5.07,
+       7.6
+      ],
+      [
+       7.67,
+       9.8
+      ]
+     ]
+    },
+    {
+     "site": "corridor.py:137",
+     "what": "S4 corridor walls (perspective image planes, black world)",
+     "segments": [
+      [
+       9.0,
+       12.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:17",
+     "what": "S5 THROTTLE letters: footage faces on extruded type + glass-floor reflection",
+     "segments": [
+      [
+       15.13,
+       17.23
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "corridor_frame.py:18",
+     "what": "S5 THROTTLE letters: footage faces on extruded type (main pass)",
+     "segments": [
+      [
+       15.17,
+       17.27
+      ],
+      [
+       17.5,
+       18.93
+      ]
+     ]
+    },
+    {
+     "site": "cut7.py:304",
+     "what": "S7 the four logo pieces as footage prints (each its own clip)",
+     "segments": [
+      [
+       20.83,
+       21.9
+      ]
+     ]
+    }
+   ],
+   "history": [
+    {
+     "time": "2026-12-15 04:17:18",
+     "media": "MEDIA_SRC",
+     "note": "initial"
+    },
+    {
+     "time": "2026-12-15 04:19:30",
+     "media": "MEDIA_SRC_1080",
+     "previous": "MEDIA_SRC",
+     "note": "Phase 2: user-approved 1080p upload; trims, timing, framing unchanged"
+    }
+   ]
+  }
+ },
+ "window_index": {
+  "43.6-48.4": "SHOT_043.6-048.4",
+  "112.0-116.8": "SHOT_112.0-116.8",
+  "127.6-131.2": "SHOT_127.6-131.2",
+  "244.0-248.6": "SHOT_244.0-248.6",
+  "279.2-281.6": "SHOT_279.2-281.6",
+  "449.4-450.0": "SHOT_449.4-450.0",
+  "488.0-490.6": "SHOT_488.0-490.6",
+  "617.6-622.0": "SHOT_617.6-622.0",
+  "630.0-636.0": "SHOT_630.0-636.0",
+  "649.6-650.6": "SHOT_649.6-650.6",
+  "664.8-672.0": "SHOT_664.8-672.0",
+  "666.0-674.0": "SHOT_666.0-674.0",
+  "719.0-724.4": "SHOT_719.0-724.4",
+  "753.4-754.6": "SHOT_753.4-754.6"
+ },
+ "history": [
+  {
+   "time": "2026-12-15 04:17:18",
+   "change": "registry created from the Phase 1 manifest (14 shots, all on MEDIA_SRC)"
+  },
+  {
+   "time": "2026-12-15 04:17:21",
+   "change": "registered MEDIA_SRC_1080 (1920x804, offset +0.0417 s)"
+  },
+  {
+   "time": "2026-12-15 04:19:30",
+   "change": "replace 14 shot(s) -> MEDIA_SRC_1080: SHOT_043.6-048.4,SHOT_112.0-116.8,SHOT_127.6-131.2,SHOT_244.0-248.6,SHOT_279.2-281.6,SHOT_449.4-450.0,SHOT_488.0-490.6,SHOT_617.6-622.0,SHOT_630.0-636.0,SHOT_649.6-650.6,SHOT_664.8-672.0,SHOT_666.0-674.0,SHOT_719.0-724.4,SHOT_753.4-754.6"
+  }
+ ]
+}

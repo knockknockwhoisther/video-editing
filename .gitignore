@@ -1,0 +1,14 @@
+# Build output: regenerable from the scripts (rendered frame sequences, render chunks, caches, logs)
+**/frames/
+one_line/stage5/chunks/
+*.mkv
+*.part.*
+__pycache__/
+*.pyc
+*.log
+*.tmp
+# Too large for GitHub (>100 MB): the 1080p upload. Keep it outside git and copy it to this path to render.
+source/footage/superbike_footage_1920x804.mp4
+# Local environment / secrets (none in the project today)
+.env
+.env.*

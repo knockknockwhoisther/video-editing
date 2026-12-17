@@ -1,0 +1,660 @@
+{
+ "shots": {
+  "43.6-48.4": {
+   "segments": [
+    [
+     9.0,
+     12.933333333333334
+    ],
+    [
+     14.666666666666666,
+     18.933333333333334
+    ]
+   ],
+   "st_min": 45.6,
+   "st_max": 48.4,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "corridor.py:136:black_items": 852,
+    "typeworld.py:247:_frame": 826
+   }
+  },
+  "112.0-116.8": {
+   "segments": [
+    [
+     9.0,
+     13.466666666666667
+    ],
+    [
+     15.433333333333334,
+     18.933333333333334
+    ]
+   ],
+   "st_min": 112.6,
+   "st_max": 116.8,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "corridor.py:116:exit_items": 762,
+    "crest7.py:155:crest_items": 2029,
+    "crest7.py:156:crest_items": 2029,
+    "typeworld.py:247:_frame": 648
+   }
+  },
+  "127.6-131.2": {
+   "segments": [
+    [
+     0.0,
+     12.933333333333334
+    ]
+   ],
+   "st_min": 129.0,
+   "st_max": 131.2,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "paper.py:247:figure_items": 1469,
+    "corridor.py:136:black_items": 852
+   }
+  },
+  "244.0-248.6": {
+   "segments": [
+    [
+     0.0,
+     12.933333333333334
+    ],
+    [
+     14.066666666666666,
+     18.933333333333334
+    ]
+   ],
+   "st_min": 245.0147,
+   "st_max": 248.6,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "paper.py:247:figure_items": 1469,
+    "corridor.py:136:black_items": 852,
+    "typeworld.py:247:_frame": 1872
+   }
+  },
+  "279.2-281.6": {
+   "segments": [
+    [
+     0.0,
+     9.8
+    ]
+   ],
+   "st_min": 280.3,
+   "st_max": 281.6,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "paper.py:247:figure_items": 1469
+   }
+  },
+  "449.4-450.0": {
+   "segments": [
+    [
+     0.0,
+     12.933333333333334
+    ],
+    [
+     14.833333333333334,
+     18.933333333333334
+    ],
+    [
+     20.933333333333334,
+     21.9
+    ]
+   ],
+   "st_min": 449.4,
+   "st_max": 450.0,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "paper.py:247:figure_items": 1469,
+    "corridor.py:136:black_items": 852,
+    "typeworld.py:247:_frame": 788,
+    "cut7.py:303:items": 243
+   }
+  },
+  "488.0-490.6": {
+   "segments": [
+    [
+     9.0,
+     12.933333333333334
+    ],
+    [
+     16.2,
+     21.9
+    ]
+   ],
+   "st_min": 488.0934,
+   "st_max": 490.6,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "corridor.py:136:black_items": 1704,
+    "typeworld.py:260:_frame": 554,
+    "mark.py:135:_frame": 66,
+    "cut7.py:232:items": 597
+   }
+  },
+  "617.6-622.0": {
+   "segments": [
+    [
+     0.0,
+     12.933333333333334
+    ],
+    [
+     15.266666666666667,
+     18.933333333333334
+    ]
+   ],
+   "st_min": 619.3,
+   "st_max": 622.0,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "paper.py:247:figure_items": 1469,
+    "corridor.py:136:black_items": 852,
+    "typeworld.py:247:_frame": 678
+   }
+  },
+  "630.0-636.0": {
+   "segments": [
+    [
+     0.0,
+     12.933333333333334
+    ],
+    [
+     14.966666666666667,
+     18.933333333333334
+    ],
+    [
+     20.966666666666665,
+     21.9
+    ]
+   ],
+   "st_min": 632.0,
+   "st_max": 636.0,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "paper.py:247:figure_items": 1469,
+    "corridor.py:136:black_items": 1704,
+    "typeworld.py:247:_frame": 752,
+    "cut7.py:303:items": 230
+   }
+  },
+  "649.6-650.6": {
+   "segments": [
+    [
+     9.0,
+     12.933333333333334
+    ]
+   ],
+   "st_min": 649.7,
+   "st_max": 650.6,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "corridor.py:136:black_items": 852
+   }
+  },
+  "664.8-672.0": {
+   "segments": [
+    [
+     0.0,
+     6.5
+    ]
+   ],
+   "st_min": 665.3,
+   "st_max": 672.0,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "paper.py:271:paper_items": 671,
+    "exp_a.py:182:bike_rgba": 126,
+    "page7.py:167:_inset_frame": 16
+   }
+  },
+  "666.0-674.0": {
+   "segments": [
+    [
+     0.0,
+     12.933333333333334
+    ],
+    [
+     20.866666666666667,
+     21.9
+    ]
+   ],
+   "st_min": 667.0,
+   "st_max": 672.194,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "paper.py:247:figure_items": 1469,
+    "corridor.py:136:black_items": 852,
+    "cut7.py:303:items": 251
+   }
+  },
+  "719.0-724.4": {
+   "segments": [
+    [
+     4.9,
+     9.8
+    ]
+   ],
+   "st_min": 720.9,
+   "st_max": 722.3041,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "paper.py:306:paper_items": 1203
+   }
+  },
+  "753.4-754.6": {
+   "segments": [
+    [
+     0.0,
+     12.933333333333334
+    ],
+    [
+     15.133333333333333,
+     18.933333333333334
+    ],
+    [
+     20.833333333333332,
+     21.9
+    ]
+   ],
+   "st_min": 753.5,
+   "st_max": 754.6,
+   "smooth": [
+    false
+   ],
+   "sites": {
+    "paper.py:247:figure_items": 1469,
+    "corridor.py:136:black_items": 852,
+    "typeworld.py:247:_frame": 716,
+    "cut7.py:303:items": 264
+   }
+  }
+ },
+ "read_sites": {},
+ "draw_sites": {
+  "corridor.py:117:exit_items": {
+   "segments": [
+    [
+     9.0,
+     12.433333333333334
+    ]
+   ],
+   "shapes": {
+    "640x268": 1524
+   },
+   "mag_med": 1.7069999999999999,
+   "mag_p90": 4.351,
+   "mag_max": 6.559,
+   "area_max": 0.8955,
+   "n_visible": 1524
+  },
+  "corridor.py:137:black_items": {
+   "segments": [
+    [
+     9.0,
+     12.933333333333334
+    ]
+   ],
+   "shapes": {
+    "640x268": 20448
+   },
+   "mag_med": 0.413,
+   "mag_p90": 1.2288000000000012,
+   "mag_max": 4.593,
+   "area_max": 0.2807,
+   "n_visible": 6882
+  },
+  "corridor_frame.py:17:render_black": {
+   "segments": [
+    [
+     14.366666666666667,
+     18.933333333333334
+    ]
+   ],
+   "shapes": {
+    "640x268": 6099
+   },
+   "mag_med": 1.831,
+   "mag_p90": 3.5614000000000003,
+   "mag_max": 13.194,
+   "area_max": 0.2996,
+   "n_visible": 2069
+  },
+  "corridor_frame.py:18:render_black": {
+   "segments": [
+    [
+     14.066666666666666,
+     18.933333333333334
+    ]
+   ],
+   "shapes": {
+    "640x268": 6240
+   },
+   "mag_med": 1.8215,
+   "mag_p90": 5.2755,
+   "mag_max": 62.435,
+   "area_max": 1.0,
+   "n_visible": 2356
+  },
+  "crest7.py:157:crest_items": {
+   "segments": [
+    [
+     12.433333333333334,
+     13.466666666666667
+    ]
+   ],
+   "shapes": {
+    "640x268": 4058
+   },
+   "mag_med": 3.793,
+   "mag_p90": 6.7,
+   "mag_max": 7.078,
+   "area_max": 0.9547,
+   "n_visible": 3607
+  },
+  "crest7.py:160:crest_items": {
+   "segments": [
+    [
+     12.433333333333334,
+     13.466666666666667
+    ]
+   ],
+   "shapes": {
+    "640x268": 4058
+   },
+   "mag_med": 3.6959999999999997,
+   "mag_p90": 7.033,
+   "mag_max": 7.257,
+   "area_max": 1.0,
+   "n_visible": 3610
+  },
+  "cut7.py:252:items": {
+   "segments": [
+    [
+     19.233333333333334,
+     20.733333333333334
+    ]
+   ],
+   "shapes": {
+    "640x268": 310
+   },
+   "mag_med": 7.504,
+   "mag_p90": 8.3768,
+   "mag_max": 9.363,
+   "area_max": 1.0,
+   "n_visible": 310
+  },
+  "cut7.py:253:items": {
+   "segments": [
+    [
+     19.233333333333334,
+     20.733333333333334
+    ]
+   ],
+   "shapes": {
+    "640x268": 310
+   },
+   "mag_med": 7.504,
+   "mag_p90": 8.3768,
+   "mag_max": 9.363,
+   "area_max": 1.0,
+   "n_visible": 310
+  },
+  "cut7.py:262:items": {
+   "segments": [
+    [
+     19.233333333333334,
+     20.733333333333334
+    ]
+   ],
+   "shapes": {
+    "640x268": 1240
+   },
+   "mag_med": 7.504,
+   "mag_p90": 8.3785,
+   "mag_max": 9.4,
+   "area_max": 1.0,
+   "n_visible": 1240
+  },
+  "cut7.py:277:items": {
+   "segments": [
+    [
+     20.666666666666668,
+     20.8
+    ]
+   ],
+   "shapes": {
+    "640x268": 89
+   },
+   "mag_med": 9.341,
+   "mag_p90": 9.623,
+   "mag_max": 9.753,
+   "area_max": 1.0,
+   "n_visible": 89
+  },
+  "cut7.py:283:items": {
+   "segments": [
+    [
+     20.7,
+     21.5
+    ]
+   ],
+   "shapes": {
+    "640x268": 1029
+   },
+   "mag_med": 6.028,
+   "mag_p90": 9.0874,
+   "mag_max": 9.749,
+   "area_max": 1.0,
+   "n_visible": 737
+  },
+  "cut7.py:297:items": {
+   "segments": [
+    [
+     20.7,
+     20.9
+    ],
+    [
+     21.866666666666667,
+     21.9
+    ]
+   ],
+   "shapes": {
+    "640x268": 113
+   },
+   "mag_med": 7.164,
+   "mag_p90": 9.753,
+   "mag_max": 9.796,
+   "area_max": 2.368,
+   "n_visible": 85
+  },
+  "cut7.py:304:items": {
+   "segments": [
+    [
+     20.833333333333332,
+     21.9
+    ]
+   ],
+   "shapes": {
+    "640x268": 988
+   },
+   "mag_med": 0.728,
+   "mag_p90": 0.8728000000000011,
+   "mag_max": 1.053,
+   "area_max": 0.0969,
+   "n_visible": 988
+  },
+  "mark.py:144:_frame": {
+   "segments": [
+    [
+     18.933333333333334,
+     19.266666666666666
+    ]
+   ],
+   "shapes": {
+    "640x268": 66
+   },
+   "mag_med": 7.164,
+   "mag_p90": 7.164,
+   "mag_max": 7.164,
+   "area_max": 1.0,
+   "n_visible": 66
+  },
+  "mark.py:263:_frame": {
+   "segments": [
+    [
+     20.7,
+     21.866666666666667
+    ]
+   ],
+   "shapes": {
+    "640x268": 1035
+   },
+   "mag_med": 7.4399999999999995,
+   "mag_p90": 9.439599999999999,
+   "mag_max": 9.89,
+   "area_max": 2.368,
+   "n_visible": 742
+  },
+  "page7.py:121:loupe_items": {
+   "segments": [
+    [
+     0.6333333333333333,
+     4.133333333333334
+    ]
+   ],
+   "shapes": {
+    "640x268": 135
+   },
+   "mag_med": 5.139,
+   "mag_p90": 5.525,
+   "mag_max": 5.528,
+   "area_max": 0.7611,
+   "n_visible": 135
+  },
+  "page7.py:201:inset_items": {
+   "segments": [
+    [
+     1.4666666666666666,
+     5.1
+    ]
+   ],
+   "shapes": {
+    "640x268": 633
+   },
+   "mag_med": 2.6635,
+   "mag_p90": 2.6919,
+   "mag_max": 2.692,
+   "area_max": 0.3634,
+   "n_visible": 272
+  },
+  "paper.py:248:figure_items": {
+   "segments": [
+    [
+     0.0,
+     9.8
+    ]
+   ],
+   "shapes": {
+    "640x268": 11752
+   },
+   "mag_med": 0.714,
+   "mag_p90": 1.7191000000000003,
+   "mag_max": 4.121,
+   "area_max": 0.0661,
+   "n_visible": 1570
+  },
+  "paper.py:272:paper_items": {
+   "segments": [
+    [
+     0.0,
+     6.5
+    ]
+   ],
+   "shapes": {
+    "640x268": 671
+   },
+   "mag_med": 2.3609999999999998,
+   "mag_p90": 2.625,
+   "mag_max": 2.632,
+   "area_max": 0.3674,
+   "n_visible": 250
+  },
+  "paper.py:275:paper_items": {
+   "segments": [
+    [
+     0.6333333333333333,
+     3.7666666666666666
+    ]
+   ],
+   "shapes": {
+    "640x268": 126
+   },
+   "mag_med": 2.4160000000000004,
+   "mag_p90": 2.631,
+   "mag_max": 2.632,
+   "area_max": 0.3674,
+   "n_visible": 126
+  },
+  "paper.py:307:paper_items": {
+   "segments": [
+    [
+     4.9,
+     9.8
+    ]
+   ],
+   "shapes": {
+    "640x268": 1203
+   },
+   "mag_med": 1.411,
+   "mag_p90": 4.3210000000000015,
+   "mag_max": 42.077,
+   "area_max": 1.0,
+   "n_visible": 517
+  },
+  "typeworld.py:261:_frame": {
+   "segments": [
+    [
+     16.2,
+     18.933333333333334
+    ]
+   ],
+   "shapes": {
+    "640x268": 1108
+   },
+   "mag_med": 3.489,
+   "mag_p90": 6.841600000000001,
+   "mag_max": 7.15,
+   "area_max": 0.9981,
+   "n_visible": 1073
+  }
+ }
+}

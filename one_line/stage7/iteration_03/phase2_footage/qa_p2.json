@@ -1,0 +1,98 @@
+{
+ "probe": {
+  "programs": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "duration": "25.000000",
+    "nb_read_frames": "750"
+   },
+   {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "duration": "25.000000",
+    "nb_read_frames": "1172"
+   }
+  ],
+  "format": {
+   "duration": "25.000000",
+   "size": "79050673"
+  }
+ },
+ "black": [],
+ "freeze": [],
+ "loudness_summary": "Summary: Integrated loudness: I: -14.0 LUFS Threshold: -24.3 LUFS Loudness range: LRA: 5.1 LU Threshold: -33.9 LUFS LRA low: -17.7 LUFS LRA high: -12.6 LUFS True peak: Peak: -1.5 dBFS",
+ "per_sequence": {
+  "S1": {
+   "frames": 147,
+   "mean_abs_change": 1.012,
+   "share_px_changed_gt8": 0.0239,
+   "detail_2C": 3.214,
+   "detail_P2": 3.382,
+   "identical_frames": 4
+  },
+  "S2": {
+   "frames": 73,
+   "mean_abs_change": 0.088,
+   "share_px_changed_gt8": 0.0005,
+   "detail_2C": 1.746,
+   "detail_P2": 1.759,
+   "identical_frames": 0
+  },
+  "S3": {
+   "frames": 74,
+   "mean_abs_change": 0.213,
+   "share_px_changed_gt8": 0.0019,
+   "detail_2C": 1.594,
+   "detail_P2": 1.62,
+   "identical_frames": 0
+  },
+  "S4": {
+   "frames": 91,
+   "mean_abs_change": 0.91,
+   "share_px_changed_gt8": 0.0234,
+   "detail_2C": 1.258,
+   "detail_P2": 1.305,
+   "identical_frames": 0
+  },
+  "S5": {
+   "frames": 128,
+   "mean_abs_change": 0.256,
+   "share_px_changed_gt8": 0.0057,
+   "detail_2C": 1.484,
+   "detail_P2": 1.511,
+   "identical_frames": 25
+  },
+  "S6": {
+   "frames": 55,
+   "mean_abs_change": 2.945,
+   "share_px_changed_gt8": 0.0928,
+   "detail_2C": 1.673,
+   "detail_P2": 1.819,
+   "identical_frames": 0
+  },
+  "S7": {
+   "frames": 92,
+   "mean_abs_change": 2.098,
+   "share_px_changed_gt8": 0.062,
+   "detail_2C": 1.913,
+   "detail_P2": 1.971,
+   "identical_frames": 3
+  },
+  "S8": {
+   "frames": 90,
+   "mean_abs_change": 0.0,
+   "share_px_changed_gt8": 0.0,
+   "detail_2C": 2.189,
+   "detail_P2": 2.189,
+   "identical_frames": 90
+  }
+ }
+}
