@@ -276,6 +276,11 @@ def _frame(t):
 
 
 def frame(t):
+    import v7
+    if v7.on("s7sep", "PUNCH"):        # X2: the punch-in is a hard cut: the frame that holds it is not blurred across it
+        tc = SEAM_67 - BEAT + 0.916
+        if abs(t - tc) < 0.25 / 30:
+            t = tc + 0.25 / 30 + 1e-4
     d = delta(t)
     busy = T_ORB[0] < d < T_ORB[1] + 0.1 or T_GROW[0] < d < T_SWEEP[1] + 0.05 or 3.3 < d < LOCK + 0.6
     if 3.25 < d < 3.62:                      # the convergence: dense samples, shorter shutter

@@ -147,6 +147,15 @@ def cam_chase(t):
         accs = cam8.gsmooth(lambda x: (_xraw(x + h) - 2 * _xraw(x) + _xraw(x - h)) / (h * h), t, 0.26)
         roll = cam8.soft(-accs * 0.004, 9.0) * (1 - seg(t, 8.6, 9.2))
     f = 1000 + 260 * seg(t, 8.2, 9.15) - 420 * seg(t, 9.2, PORTAL, ease_expo_in)
+    if v7.on("chase", "ARC"):
+        # Iteration 4 experiment X4: the approach to the SPEED plate and FIG. 10 is taken off-axis (an arc out to the
+        # left and back, a lower lens height, a lean into the arc) so the two planes slide against each other in depth
+        # and square up only for the portal; zero offset and zero velocity at both ends (sin^2).
+        u = seg(t, 8.10, 9.50)
+        b_ = math.sin(math.pi * u) ** 2
+        pos = pos + np.array([-360.0 * b_, 60.0 * b_, 0.0])
+        tgt = tgt + np.array([70.0 * b_, 0.0, 0.0])
+        roll = roll + 4.0 * b_
     return pos, tgt, f, roll
 
 
@@ -400,6 +409,8 @@ def frame(t):
         return _frame(t)
     if PORTAL - 0.45 < t or DROP - 0.04 < t < DROP + 0.5:
         n = 12
+    elif v7.on("chase", "ARC") and 8.05 < t < 9.55:   # X4: the lateral arc needs denser samples (no strobed line)
+        n = 16
     elif 6.65 < t < 7.75:                         # It2B: the dive
         n = 10
     elif t < DROP + 1.0 or t > PORTAL - 0.8:

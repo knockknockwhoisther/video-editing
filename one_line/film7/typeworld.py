@@ -216,7 +216,48 @@ def _p2tau(t):
     return t
 
 
+# ------------------------------------------------------------------ Iteration 4 experiment X1 (S7V "thr=RAMP")
+# THROTTLE 13.90-17.40: the same camera path, re-timed on the reel clock: a whip along the standing letters, a near
+# stop at the O (the footage in the counter gets a moment of stillness), then a push into the counter.  End points
+# and end speeds are unchanged (the profile integrates to the original 3.5 s), so the hand-offs either side are kept.
+_RAMP = []
+
+
+def thr_ramp(t):
+    import v7
+    if not v7.on("thr", "RAMP") or not (13.90 < t < 17.40):
+        return t
+    if not _RAMP:
+        K = [(13.90, 1.0), (14.30, 1.12), (14.90, 1.32), (15.55, 1.32), (16.00, 0.50), (16.30, 0.26), (16.62, 0.42),
+             (17.02, 1.30), (17.40, 1.0)]
+        f = PchipInterpolator(*zip(*K))
+        tt = np.linspace(13.90, 17.40, 3501)
+        v = f(tt)
+        cum = np.concatenate([[0], np.cumsum(0.5 * (v[1:] + v[:-1]) * np.diff(tt))])
+        _RAMP.append((tt, 13.90 + 3.50 * cum / cum[-1]))
+    tt, tau = _RAMP[0]
+    return float(np.interp(t, tt, tau))
+
+
+# Iteration 4 experiment X5 (S7V "cnt=SETTLE"): the move through the counter arrives instead of creeping: the last
+# 1.6 s of the path (the slow 450 -> 700 approach to the hero) is taken in 0.55 s, leaving the speed it entered with,
+# and the camera then holds still while the footage plays on in slow motion: a breath of stillness before S7.
+CNT_A, CNT_B = 17.40, 17.95
+
+
+def cnt_settle(t):
+    import v7
+    if not v7.on("cnt", "SETTLE") or t <= CNT_A:
+        return t
+    L = SEAM_67 + 0.1 - CNT_A
+    u = min(1.0, (t - CNT_A) / (CNT_B - CNT_A))
+    m0 = (CNT_B - CNT_A) / L                      # leaves 17.40 at the path's own speed (path-s per reel-s = 1)
+    h = (-2 * u ** 3 + 3 * u ** 2) + m0 * (u ** 3 - 2 * u ** 2 + u)
+    return CNT_A + L * h
+
+
 def camera(t):
+    t = cnt_settle(thr_ramp(t))
     t0 = t
     ip, it, ir, if_ = _keys()
     import cam8

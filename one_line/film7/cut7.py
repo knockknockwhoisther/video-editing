@@ -197,7 +197,9 @@ def dim_cf(k):
     if k <= 0.001:
         return None
     a = 1 - k
-    p = np.asarray(PAPER, float) * k
+    # Iteration 4 experiment X3 (S7V "s7rel=INK"): a cut-off region loses its charge into ink, not into paper-grey,
+    # so the mark stays lit against a darkening frame and the paper arrives as a change of light when the pieces fall
+    p = np.asarray(INK if v7.on("s7rel", "INK") else PAPER, float) * k
     return skia.ColorFilters.Matrix([a, 0, 0, 0, float(p[0]), 0, a, 0, 0, float(p[1]), 0, 0, a, 0, float(p[2]), 0, 0, 0, 1, 0])
 
 
@@ -229,8 +231,17 @@ SLIP = 9.0
 
 def items(d, t, mark, paths, cs):
     out = []
-    img = ol.grade_red(__import__('cam8').sharpen_hero(__import__('cam8').hero_frame(*mark.HERO, mark.hero_st(t))), mono_tone=(0.95, 0.94, 0.91), contrast=1.18)
+    ctr = 1.18
+    if v7.on("s7sep", "PUNCH"):          # Iteration 4 experiment X2: the cut into S7 is a change of state
+        ctr = 1.18 + 0.30 * (1 - seg(d, 0.916 + 0.30, 0.916 + 1.10, ease_io))
+    img = ol.grade_red(__import__('cam8').sharpen_hero(__import__('cam8').hero_frame(*mark.HERO, mark.hero_st(t))), mono_tone=(0.95, 0.94, 0.91), contrast=ctr)
     rect = wl.cover_rect(640, 268, 1080, 1920, 0.56, 0.5)
+    if v7.on("s7sep", "PUNCH"):
+        # a hard punch-in on the cut (1.16x about the first blade's contact) that settles back to the full frame
+        # on a damped spring over the first two strikes: the image is put under the blade, not continued
+        z = 1.0 + 0.16 * (1 - min(1.0, spring(d, 0.916, 1.1, 0.9)))
+        cxp, cyp = 760.0, 900.0
+        rect = (cxp + (rect[0] - cxp) * z, cyp + (rect[1] - cyp) * z, rect[2] * z, rect[3] * z)
     hp = scr_plane(DH)
     k = DH / F
     cl = cuts()
