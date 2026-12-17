@@ -12,3 +12,4 @@ source/footage/superbike_footage_1920x804.mp4
 # Local environment / secrets (none in the project today)
 .env
 .env.*
+review_packages/*.zip
