@@ -1,0 +1,17 @@
+{
+ "X1_throttle_ramp": {
+  "s7v": "thr=RAMP",
+  "frames": [
+   415,
+   525
+  ],
+  "seconds": [
+   13.833,
+   17.533
+  ],
+  "mean_abs_diff_vs_baseline": [
+   0.0,
+   37.39
+  ]
+ }
+}
