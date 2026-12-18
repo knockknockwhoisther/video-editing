@@ -2,7 +2,7 @@
 
 An independent creative stress test built from two supplied assets: *Redbull f1 takes Miami - Johnny FPV.mp4* and *Zindagi Meri Dance Dance*. It is 43.4 s at 3840×2160, 23.976 fps.
 
-**Watch:** `renders/ZINDAGI_4K_delivery.mp4` (4K) or `renders/ZINDAGI_1080p_delivery.mp4`. Contact sheet: `renders/ZINDAGI_contact_sheet.jpg`.
+**Watch:** `renders/ZINDAGI_preview_1080p_compatible.mp4` (most compatible: H.264 Main 4.0, plays on phones and in-app viewers), `renders/ZINDAGI_4K_delivery.mp4` (4K) or `renders/ZINDAGI_1080p_delivery.mp4`. Contact sheet: `renders/ZINDAGI_contact_sheet.jpg`.
 The ProRes 422 HQ master (3.96 GB) is too large for git. Regenerate it with the pipeline below (it lands in `renders/master/`).
 
 ## Documents
