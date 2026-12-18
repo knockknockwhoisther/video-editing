@@ -38,3 +38,7 @@ should_not_exist/*/build/
 
 # now: regenerable volumes and frames
 now/build/
+
+# now2: regenerable build data and downloaded models
+now2/build/
+now2/models/
