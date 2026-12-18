@@ -1,0 +1,92 @@
+{
+ "P4_s8_letterpress": {
+  "frames": [
+   655,
+   749
+  ],
+  "seconds": [
+   21.833,
+   25.0
+  ],
+  "mean_abs_diff_vs_it4": [
+   0.0,
+   9.3
+  ],
+  "mean_abs_diff_vs_phase3": [
+   0.0,
+   9.3
+  ]
+ },
+ "P5_opening_printed": {
+  "frames": [
+   0,
+   150
+  ],
+  "seconds": [
+   0.0,
+   5.033
+  ],
+  "mean_abs_diff_vs_it4": [
+   0.0,
+   5.55
+  ],
+  "mean_abs_diff_vs_phase3": [
+   0.0,
+   5.55
+  ]
+ },
+ "P3_s7_prints": {
+  "frames": [
+   618,
+   662
+  ],
+  "seconds": [
+   20.6,
+   22.1
+  ],
+  "mean_abs_diff_vs_it4": [
+   0.0,
+   1.12
+  ],
+  "mean_abs_diff_vs_phase3": [
+   0.0,
+   122.14
+  ]
+ },
+ "P1_throttle_lit": {
+  "frames": [
+   415,
+   525
+  ],
+  "seconds": [
+   13.833,
+   17.533
+  ],
+  "mean_abs_diff_vs_it4": [
+   0.0,
+   22.59
+  ],
+  "mean_abs_diff_vs_phase3": [
+   0.0,
+   50.44
+  ]
+ },
+ "P2_throttle_lit_lineLight": {
+  "frames": [
+   415,
+   525
+  ],
+  "seconds": [
+   13.833,
+   17.533
+  ],
+  "mean_abs_diff_vs_it4": [
+   0.0,
+   22.91
+  ],
+  "mean_abs_diff_vs_phase3": [
+   0.0,
+   50.65
+  ]
+ }
+}

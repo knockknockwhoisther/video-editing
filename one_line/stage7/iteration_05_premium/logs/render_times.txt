@@ -1,0 +1,4 @@
+P3_s7_prints 45 frames 496s
+P1_throttle_lit 111 frames 1052s
+P2_throttle_lit_lineLight 111 frames 989s
+DONE
