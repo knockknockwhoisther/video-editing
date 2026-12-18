@@ -34,3 +34,4 @@ fpv_stress_test/renders/master/
 
 # should_not_exist/unfilmed: regenerable build data
 should_not_exist/unfilmed/build/
+should_not_exist/*/build/
