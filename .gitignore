@@ -25,3 +25,9 @@ one_line/stage7/iteration_05_premium/experiments/frames/
 # Miami FPV source footage (large)
 miami_fpv/source/*.mp4
 miami_fpv/source/*.webm
+# fpv_stress_test: regenerable caches, proxies and render frames
+fpv_stress_test/cache/
+fpv_stress_test/proxy/
+fpv_stress_test/build/
+fpv_stress_test/analysis/thumbs/
+fpv_stress_test/renders/master/

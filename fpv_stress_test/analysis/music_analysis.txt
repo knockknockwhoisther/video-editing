@@ -1,0 +1,386 @@
+dur 384.69514739229027 tempo [107.66601562] nbeats 676
+segments [1.2, 26.1, 27.2, 60.0, 65.1, 99.7, 116.6, 118.9, 137.6, 142.1, 146.1, 178.3, 178.9, 187.4, 204.4, 230.4, 232.7, 287.0, 291.5, 296.1, 308.0, 311.9, 346.4, 370.8]
+  0 rms0.023 low3.42 mid0.12 hi0.000 voc0.00 perc0.02 on0.22
+  1 rms0.091 low13.81 mid0.90 hi0.357 voc0.03 perc0.48 on2.49
+  2 rms0.092 low14.58 mid0.91 hi0.336 voc0.03 perc0.48 on2.67
+  3 rms0.101 low15.46 mid0.85 hi0.266 voc0.04 perc0.39 on2.51
+  4 rms0.070 low10.90 mid0.66 hi0.242 voc0.08 perc0.34 on1.89
+  5 rms0.102 low15.63 mid1.22 hi0.379 voc0.18 perc0.49 on2.17
+  6 rms0.086 low12.66 mid1.41 hi0.392 voc0.28 perc0.51 on1.76
+  7 rms0.093 low13.74 mid1.37 hi0.439 voc0.29 perc0.49 on1.88
+  8 rms0.094 low9.98 mid1.46 hi0.293 voc0.20 perc0.35 on1.55
+  9 rms0.109 low14.55 mid1.44 hi0.360 voc0.12 perc0.48 on2.18
+ 10 rms0.105 low14.44 mid1.33 hi0.354 voc0.08 perc0.48 on2.21
+ 11 rms0.108 low14.04 mid1.50 hi0.341 voc0.12 perc0.48 on2.33
+ 12 rms0.106 low16.21 mid1.13 hi0.198 voc0.18 perc0.28 on1.56
+ 13 rms0.099 low12.26 mid1.84 hi0.409 voc0.32 perc0.56 on2.00
+ 14 rms0.108 low15.02 mid1.77 hi0.557 voc0.27 perc0.62 on1.78
+ 15 rms0.093 low12.90 mid1.57 hi0.359 voc0.24 perc0.50 on2.11
+ 16 rms0.094 low11.82 mid2.11 hi0.416 voc0.42 perc0.53 on1.82
+ 17 rms0.103 low12.48 mid1.94 hi0.347 voc0.34 perc0.51 on2.09
+ 18 rms0.108 low14.40 mid1.95 hi0.406 voc0.41 perc0.55 on2.04
+ 19 rms0.120 low14.73 mid2.85 hi0.604 voc0.62 perc0.70 on1.66
+ 20 rms0.101 low13.26 mid2.06 hi0.610 voc0.46 perc0.58 on1.62
+ 21 rms0.105 low16.87 mid0.89 hi0.531 voc0.16 perc0.39 on1.14
+ 22 rms0.110 low11.81 mid1.78 hi0.819 voc0.38 perc0.67 on1.73
+ 23 rms0.106 low14.87 mid1.36 hi0.642 voc0.25 perc0.55 on1.56
+ 24 rms0.108 low11.84 mid1.98 hi0.702 voc0.37 perc0.65 on1.88
+ 25 rms0.075 low11.31 mid0.67 hi0.327 voc0.21 perc0.20 on0.91
+ 26 rms0.081 low8.25 mid0.86 hi0.304 voc0.38 perc0.11 on1.32
+ 27 rms0.075 low8.14 mid0.64 hi0.338 voc0.31 perc0.12 on1.27
+ 28 rms0.115 low14.85 mid1.46 hi0.621 voc0.21 perc0.55 on2.00
+ 29 rms0.096 low11.62 mid1.37 hi0.568 voc0.30 perc0.46 on1.70
+ 30 rms0.115 low17.81 mid1.52 hi0.475 voc0.17 perc0.56 on1.89
+ 31 rms0.096 low11.34 mid1.69 hi0.576 voc0.23 perc0.63 on2.08
+ 32 rms0.123 low14.37 mid2.40 hi0.612 voc0.42 perc0.68 on1.89
+ 33 rms0.087 low9.33 mid2.20 hi0.492 voc0.37 perc0.60 on2.12
+ 34 rms0.099 low14.67 mid1.54 hi0.412 voc0.24 perc0.51 on1.90
+ 35 rms0.119 low14.07 mid2.26 hi0.532 voc0.38 perc0.66 on2.01
+ 36 rms0.106 low13.08 mid2.21 hi0.655 voc0.39 perc0.75 on1.97
+ 37 rms0.116 low14.81 mid2.18 hi0.578 voc0.43 perc0.64 on2.25
+ 38 rms0.093 low11.89 mid2.00 hi0.366 voc0.53 perc0.42 on1.66
+ 39 rms0.120 low18.23 mid1.73 hi0.488 voc0.23 perc0.60 on2.02
+ 40 rms0.109 low11.37 mid2.38 hi0.537 voc0.56 perc0.63 on1.76
+ 41 rms0.107 low13.18 mid2.15 hi0.687 voc0.36 perc0.71 on2.17
+ 42 rms0.095 low8.45 mid2.02 hi0.638 voc0.42 perc0.56 on1.74
+ 43 rms0.121 low16.67 mid2.15 hi0.621 voc0.33 perc0.67 on1.77
+ 44 rms0.136 low15.30 mid2.66 hi0.828 voc0.82 perc0.70 on1.75
+ 45 rms0.118 low13.05 mid2.19 hi0.632 voc0.75 perc0.57 on1.79
+ 46 rms0.095 low14.17 mid1.26 hi0.348 voc0.22 perc0.42 on1.97
+ 47 rms0.112 low12.71 mid1.08 hi0.625 voc0.28 perc0.43 on1.82
+ 48 rms0.133 low17.90 mid1.36 hi0.758 voc0.27 perc0.58 on2.00
+ 49 rms0.112 low10.65 mid1.63 hi0.733 voc0.31 perc0.60 on1.90
+ 50 rms0.093 low10.75 mid1.72 hi0.621 voc0.20 perc0.57 on2.19
+ 51 rms0.093 low10.42 mid1.40 hi0.494 voc0.25 perc0.47 on1.78
+ 52 rms0.130 low16.22 mid2.20 hi0.711 voc0.37 perc0.75 on1.98
+ 53 rms0.108 low14.92 mid1.72 hi0.505 voc0.27 perc0.59 on1.83
+ 54 rms0.096 low11.62 mid1.51 hi0.474 voc0.23 perc0.56 on2.24
+ 55 rms0.098 low14.26 mid1.29 hi0.531 voc0.33 perc0.45 on1.20
+ 56 rms0.108 low12.91 mid2.01 hi0.615 voc0.37 perc0.72 on2.03
+ 57 rms0.119 low17.04 mid2.00 hi0.469 voc0.39 perc0.60 on1.81
+ 58 rms0.088 low10.65 mid1.55 hi0.567 voc0.21 perc0.66 on2.39
+ 59 rms0.073 low8.77 mid1.21 hi0.544 voc0.16 perc0.52 on1.60
+ 60 rms0.115 low7.74 mid2.04 hi0.214 voc0.56 perc0.31 on1.64
+ 61 rms0.085 low11.85 mid1.36 hi0.180 voc0.24 perc0.30 on1.72
+ 62 rms0.065 low9.59 mid0.42 hi0.071 voc0.10 perc0.10 on1.47
+ 63 rms0.039 low5.81 mid0.24 hi0.002 voc0.04 perc0.04 on0.81
+ 64 rms0.103 low14.46 mid1.69 hi0.294 voc0.51 perc0.38 on1.83
+ 65 rms0.125 low12.95 mid2.48 hi0.675 voc0.69 perc0.75 on2.52
+ 66 rms0.124 low16.59 mid2.20 hi0.719 voc0.41 perc0.81 on2.23
+ 67 rms0.098 low9.52 mid1.79 hi0.688 voc0.32 perc0.72 on2.81
+ 68 rms0.104 low10.39 mid1.93 hi0.644 voc0.46 perc0.62 on2.51
+ 69 rms0.136 low13.26 mid3.18 hi0.719 voc1.01 perc0.79 on2.26
+ 70 rms0.122 low15.42 mid2.25 hi0.714 voc0.52 perc0.80 on2.56
+ 71 rms0.126 low15.86 mid2.06 hi0.634 voc0.35 perc0.73 on2.49
+ 72 rms0.093 low10.17 mid1.22 hi0.477 voc0.33 perc0.46 on2.54
+ 73 rms0.136 low15.88 mid2.98 hi0.907 voc0.84 perc0.85 on2.27
+ 74 rms0.127 low12.85 mid2.54 hi0.654 voc0.72 perc0.74 on2.41
+ 75 rms0.121 low15.93 mid2.20 hi0.727 voc0.43 perc0.81 on2.35
+ 76 rms0.088 low6.91 mid1.73 hi0.653 voc0.33 perc0.65 on2.37
+ 77 rms0.116 low13.41 mid1.93 hi0.675 voc0.42 perc0.68 on2.90
+ 78 rms0.136 low13.54 mid3.22 hi0.710 voc1.03 perc0.78 on2.08
+ 79 rms0.124 low14.86 mid2.33 hi0.737 voc0.56 perc0.82 on2.69
+ 80 rms0.125 low15.91 mid2.04 hi0.615 voc0.39 perc0.70 on2.49
+ 81 rms0.095 low10.72 mid1.31 hi0.537 voc0.33 perc0.53 on2.41
+ 82 rms0.137 low15.73 mid2.99 hi0.912 voc0.82 perc0.86 on2.44
+ 83 rms0.127 low12.62 mid2.61 hi0.658 voc0.75 perc0.74 on2.26
+ 84 rms0.115 low14.38 mid2.27 hi0.749 voc0.47 perc0.81 on2.57
+ 85 rms0.088 low8.02 mid1.54 hi0.580 voc0.34 perc0.56 on2.19
+ 86 rms0.124 low14.25 mid2.09 hi0.736 voc0.36 perc0.80 on3.02
+ 87 rms0.135 low13.91 mid3.21 hi0.675 voc1.04 perc0.75 on2.03
+ 88 rms0.123 low13.74 mid2.34 hi0.736 voc0.59 perc0.80 on2.78
+ 89 rms0.117 low15.74 mid1.55 hi0.485 voc0.41 perc0.50 on1.78
+ 90 rms0.105 low11.68 mid1.76 hi0.668 voc0.31 perc0.73 on2.86
+ 91 rms0.133 low15.07 mid2.93 hi0.892 voc0.78 perc0.84 on2.41
+ 92 rms0.131 low12.41 mid2.82 hi0.682 voc0.88 perc0.75 on2.35
+ 93 rms0.108 low12.29 mid2.31 hi0.762 voc0.53 perc0.79 on2.53
+ 94 rms0.102 low10.97 mid1.64 hi0.616 voc0.37 perc0.62 on2.14
+ 95 rms0.121 low13.96 mid2.03 hi0.735 voc0.33 perc0.80 on3.02
+ 96 rms0.133 low14.18 mid3.16 hi0.677 voc1.01 perc0.75 on2.09
+ 97 rms0.120 low12.89 mid2.27 hi0.658 voc0.59 perc0.73 on2.83
+ 98 rms0.117 low16.45 mid1.50 hi0.532 voc0.40 perc0.54 on1.76
+ 99 rms0.076 low5.82 mid1.46 hi0.571 voc0.28 perc0.54 on2.89
+100 rms0.155 low13.91 mid2.97 hi1.425 voc0.92 perc1.00 on1.92
+101 rms0.153 low10.13 mid2.78 hi1.358 voc1.51 perc0.80 on1.83
+102 rms0.155 low10.69 mid2.94 hi1.040 voc1.16 perc0.67 on1.51
+103 rms0.124 low11.75 mid3.01 hi0.851 voc0.70 perc0.87 on2.16
+104 rms0.134 low12.01 mid2.73 hi0.963 voc0.82 perc0.84 on2.09
+105 rms0.163 low15.17 mid3.44 hi1.269 voc1.31 perc0.91 on1.80
+106 rms0.152 low10.81 mid2.64 hi1.124 voc1.41 perc0.71 on1.83
+107 rms0.135 low15.08 mid2.65 hi0.839 voc0.92 perc0.68 on1.65
+108 rms0.126 low11.17 mid2.66 hi0.881 voc0.54 perc0.87 on2.11
+109 rms0.143 low15.27 mid3.04 hi1.169 voc0.80 perc0.96 on1.95
+110 rms0.154 low7.86 mid3.26 hi1.311 voc1.26 perc0.80 on1.70
+111 rms0.148 low11.14 mid2.73 hi1.111 voc1.05 perc0.73 on1.52
+112 rms0.123 low12.42 mid3.03 hi0.843 voc0.72 perc0.83 on2.04
+113 rms0.137 low12.76 mid2.80 hi1.001 voc0.79 perc0.88 on2.11
+114 rms0.153 low12.76 mid3.52 hi1.024 voc1.12 perc0.84 on1.88
+115 rms0.154 low11.01 mid2.43 hi1.019 voc1.41 perc0.54 on1.55
+116 rms0.126 low5.02 mid3.19 hi1.054 voc1.18 perc0.76 on1.77
+117 rms0.097 low0.71 mid2.09 hi1.058 voc1.15 perc0.49 on1.64
+118 rms0.148 low7.80 mid3.24 hi0.801 voc1.00 perc0.61 on1.80
+119 rms0.104 low6.30 mid2.70 hi0.610 voc0.94 perc0.59 on1.98
+120 rms0.124 low16.03 mid2.32 hi0.727 voc0.51 perc0.81 on2.47
+121 rms0.117 low13.91 mid1.91 hi0.696 voc0.32 perc0.78 on2.41
+122 rms0.110 low12.06 mid1.81 hi0.722 voc0.33 perc0.76 on3.11
+123 rms0.118 low12.83 mid2.68 hi0.584 voc0.86 perc0.63 on2.20
+124 rms0.107 low12.14 mid1.87 hi0.496 voc0.59 perc0.54 on2.09
+125 rms0.135 low18.58 mid2.13 hi0.765 voc0.38 perc0.85 on2.72
+126 rms0.095 low10.04 mid1.79 hi0.615 voc0.26 perc0.71 on2.45
+127 rms0.128 low9.61 mid2.61 hi1.052 voc0.76 perc0.86 on2.30
+128 rms0.177 low7.86 mid3.19 hi0.785 voc1.58 perc0.56 on1.55
+129 rms0.180 low15.01 mid3.39 hi1.120 voc1.50 perc0.87 on1.89
+130 rms0.122 low14.22 mid2.66 hi0.713 voc0.79 perc0.75 on1.89
+131 rms0.120 low10.75 mid2.19 hi0.921 voc0.73 perc0.80 on2.33
+132 rms0.172 low11.17 mid2.79 hi0.770 voc1.42 perc0.56 on1.47
+133 rms0.176 low12.39 mid3.40 hi0.796 voc1.38 perc0.74 on2.09
+134 rms0.163 low17.48 mid3.39 hi0.945 voc1.24 perc0.88 on2.02
+135 rms0.122 low9.59 mid2.56 hi0.775 voc0.82 perc0.75 on2.04
+136 rms0.144 low10.37 mid3.04 hi1.022 voc1.22 perc0.78 on2.08
+137 rms0.189 low11.35 mid3.49 hi0.720 voc1.59 perc0.59 on1.72
+138 rms0.166 low13.97 mid3.12 hi1.013 voc1.40 perc0.80 on1.90
+139 rms0.135 low13.71 mid2.72 hi0.823 voc0.93 perc0.76 on2.04
+140 rms0.132 low11.58 mid2.40 hi0.822 voc0.83 perc0.74 on2.39
+141 rms0.182 low12.74 mid3.33 hi0.734 voc1.68 perc0.52 on1.57
+142 rms0.191 low12.49 mid3.47 hi0.834 voc1.52 perc0.69 on1.95
+143 rms0.140 low5.40 mid2.95 hi0.942 voc1.43 perc0.66 on1.80
+144 rms0.082 low0.75 mid1.44 hi0.952 voc0.80 perc0.50 on1.68
+145 rms0.122 low2.94 mid2.16 hi0.833 voc0.72 perc0.47 on1.68
+146 rms0.137 low13.54 mid3.09 hi0.712 voc0.98 perc0.78 on2.14
+147 rms0.126 low16.68 mid2.17 hi0.693 voc0.51 perc0.78 on2.53
+148 rms0.125 low15.82 mid2.03 hi0.632 voc0.35 perc0.74 on2.53
+149 rms0.097 low10.82 mid1.24 hi0.487 voc0.33 perc0.48 on2.55
+150 rms0.129 low15.00 mid2.70 hi0.747 voc0.80 perc0.77 on2.35
+151 rms0.117 low12.18 mid2.34 hi0.636 voc0.62 perc0.74 on2.38
+152 rms0.122 low16.85 mid2.12 hi0.695 voc0.37 perc0.80 on2.41
+153 rms0.087 low7.73 mid1.77 hi0.662 voc0.31 perc0.69 on2.72
+154 rms0.099 low10.51 mid1.74 hi0.720 voc0.27 perc0.69 on2.41
+155 rms0.132 low13.22 mid3.04 hi0.727 voc0.91 perc0.79 on2.20
+156 rms0.124 low15.11 mid2.31 hi0.718 voc0.55 perc0.81 on2.61
+157 rms0.126 low15.93 mid2.05 hi0.631 voc0.37 perc0.72 on2.50
+158 rms0.094 low10.49 mid1.27 hi0.513 voc0.34 perc0.50 on2.57
+159 rms0.135 low15.78 mid2.99 hi0.781 voc0.83 perc0.82 on2.40
+160 rms0.128 low12.74 mid2.59 hi0.661 voc0.75 perc0.75 on2.34
+161 rms0.118 low15.02 mid2.27 hi0.755 voc0.46 perc0.83 on2.42
+162 rms0.086 low7.18 mid1.52 hi0.583 voc0.35 perc0.55 on2.19
+163 rms0.126 low14.29 mid2.16 hi0.838 voc0.41 perc0.84 on3.13
+164 rms0.133 low13.11 mid3.17 hi0.768 voc1.11 perc0.78 on1.89
+165 rms0.128 low14.38 mid2.55 hi0.783 voc0.68 perc0.85 on2.67
+166 rms0.115 low15.34 mid1.86 hi0.589 voc0.45 perc0.63 on2.13
+167 rms0.094 low10.17 mid1.60 hi0.578 voc0.33 perc0.62 on2.32
+168 rms0.118 low13.78 mid2.39 hi0.713 voc0.52 perc0.81 on2.60
+169 rms0.121 low11.69 mid2.55 hi0.713 voc0.69 perc0.76 on2.19
+170 rms0.118 low13.17 mid2.21 hi0.783 voc0.50 perc0.77 on2.66
+171 rms0.125 low9.35 mid2.83 hi0.694 voc0.70 perc0.70 on1.92
+172 rms0.143 low13.51 mid3.22 hi0.969 voc0.59 perc0.96 on2.68
+173 rms0.172 low14.12 mid4.09 hi1.095 voc1.17 perc0.98 on1.76
+174 rms0.124 low14.45 mid2.70 hi0.911 voc0.57 perc0.92 on2.34
+175 rms0.122 low14.54 mid1.86 hi0.968 voc0.36 perc0.81 on1.54
+176 rms0.099 low10.94 mid1.79 hi0.609 voc0.31 perc0.68 on2.51
+177 rms0.111 low10.67 mid2.01 hi0.885 voc0.45 perc0.80 on2.00
+178 rms0.044 low1.72 mid1.15 hi0.409 voc0.24 perc0.39 on1.95
+179 rms0.046 low0.50 mid1.24 hi0.442 voc0.40 perc0.37 on1.71
+180 rms0.043 low0.52 mid1.18 hi0.516 voc0.15 perc0.47 on1.89
+181 rms0.060 low0.54 mid1.80 hi0.590 voc0.39 perc0.57 on2.01
+182 rms0.053 low0.34 mid1.69 hi0.280 voc0.45 perc0.33 on1.54
+183 rms0.036 low0.25 mid0.80 hi0.340 voc0.26 perc0.28 on1.42
+184 rms0.049 low0.25 mid1.27 hi0.241 voc0.34 perc0.28 on1.69
+185 rms0.046 low0.31 mid1.40 hi0.327 voc0.29 perc0.37 on1.63
+186 rms0.071 low9.06 mid1.61 hi0.340 voc0.51 perc0.42 on1.55
+187 rms0.154 low8.25 mid4.26 hi0.993 voc2.05 perc0.74 on1.33
+188 rms0.093 low10.12 mid2.10 hi0.607 voc0.81 perc0.56 on1.20
+189 rms0.175 low12.29 mid5.52 hi1.356 voc2.11 perc1.16 on1.67
+190 rms0.116 low12.46 mid3.05 hi0.892 voc1.05 perc0.88 on1.38
+191 rms0.156 low13.46 mid3.65 hi1.139 voc1.62 perc0.87 on1.77
+192 rms0.112 low9.87 mid2.82 hi0.634 voc1.49 perc0.46 on1.09
+193 rms0.140 low12.35 mid3.75 hi1.146 voc1.49 perc0.99 on1.75
+194 rms0.165 low11.72 mid5.41 hi1.125 voc2.29 perc0.97 on1.14
+195 rms0.114 low12.38 mid2.82 hi0.983 voc0.93 perc0.86 on1.81
+196 rms0.158 low7.05 mid4.88 hi1.164 voc2.36 perc0.82 on1.08
+197 rms0.123 low14.95 mid2.79 hi0.718 voc1.15 perc0.66 on1.47
+198 rms0.182 low12.66 mid5.98 hi1.328 voc2.46 perc1.11 on1.45
+199 rms0.123 low11.83 mid3.38 hi0.879 voc1.26 perc0.83 on1.45
+200 rms0.148 low12.35 mid3.79 hi1.038 voc1.63 perc0.82 on1.75
+201 rms0.126 low11.93 mid3.11 hi0.750 voc1.59 perc0.55 on1.13
+202 rms0.134 low12.58 mid3.53 hi1.134 voc1.26 perc0.99 on1.79
+203 rms0.162 low11.76 mid5.14 hi1.121 voc1.99 perc1.00 on1.23
+204 rms0.109 low10.27 mid2.80 hi0.898 voc0.94 perc0.77 on1.81
+205 rms0.114 low8.70 mid2.83 hi0.622 voc0.98 perc0.61 on2.07
+206 rms0.129 low16.58 mid2.42 hi0.772 voc0.54 perc0.86 on2.62
+207 rms0.119 low14.62 mid1.99 hi0.661 voc0.36 perc0.76 on2.33
+208 rms0.116 low12.19 mid2.00 hi0.762 voc0.38 perc0.80 on3.36
+209 rms0.120 low13.85 mid2.63 hi0.518 voc0.96 perc0.51 on1.70
+210 rms0.124 low12.79 mid2.53 hi0.680 voc0.71 perc0.76 on2.64
+211 rms0.132 low17.86 mid2.32 hi0.762 voc0.42 perc0.86 on2.37
+212 rms0.107 low10.63 mid1.90 hi0.690 voc0.37 perc0.74 on2.74
+213 rms0.111 low10.03 mid2.57 hi0.907 voc0.60 perc0.81 on2.86
+214 rms0.124 low11.11 mid2.94 hi0.648 voc1.01 perc0.67 on1.94
+215 rms0.128 low16.45 mid2.45 hi0.761 voc0.54 perc0.86 on2.76
+216 rms0.123 low15.04 mid2.05 hi0.673 voc0.37 perc0.77 on2.42
+217 rms0.111 low11.50 mid1.93 hi0.693 voc0.37 perc0.73 on3.36
+218 rms0.120 low14.50 mid2.58 hi0.557 voc0.93 perc0.54 on1.69
+219 rms0.128 low12.99 mid2.64 hi0.709 voc0.72 perc0.80 on2.73
+220 rms0.127 low16.96 mid2.25 hi0.728 voc0.43 perc0.82 on2.20
+221 rms0.106 low10.43 mid1.99 hi0.736 voc0.38 perc0.78 on2.94
+222 rms0.105 low9.92 mid2.14 hi0.809 voc0.52 perc0.69 on2.65
+223 rms0.141 low12.06 mid3.03 hi0.782 voc0.64 perc0.81 on2.14
+224 rms0.154 low15.49 mid4.19 hi0.946 voc1.19 perc0.97 on1.60
+225 rms0.149 low13.81 mid3.60 hi0.791 voc0.90 perc0.82 on1.85
+226 rms0.142 low10.63 mid3.82 hi0.696 voc1.22 perc0.67 on1.64
+227 rms0.129 low14.77 mid2.60 hi0.990 voc0.61 perc0.89 on1.94
+228 rms0.177 low12.58 mid4.03 hi1.178 voc1.47 perc0.83 on1.58
+229 rms0.180 low14.09 mid4.68 hi1.303 voc1.47 perc1.09 on1.75
+230 rms0.171 low7.63 mid5.18 hi1.086 voc1.96 perc0.83 on1.63
+231 rms0.173 low10.14 mid4.93 hi1.310 voc2.23 perc0.85 on1.28
+232 rms0.163 low12.19 mid4.09 hi1.120 voc1.43 perc0.98 on1.70
+233 rms0.167 low12.68 mid3.44 hi0.752 voc1.22 perc0.78 on1.83
+234 rms0.132 low13.10 mid2.84 hi0.917 voc0.92 perc0.83 on1.76
+235 rms0.143 low10.37 mid2.83 hi0.871 voc1.29 perc0.67 on1.49
+236 rms0.135 low14.45 mid2.67 hi0.924 voc0.85 perc0.86 on1.79
+237 rms0.175 low11.41 mid3.95 hi0.810 voc1.63 perc0.74 on1.60
+238 rms0.170 low14.43 mid3.86 hi0.838 voc1.51 perc0.79 on1.86
+239 rms0.149 low5.68 mid3.98 hi0.788 voc1.90 perc0.59 on1.50
+240 rms0.149 low15.31 mid3.56 hi1.081 voc1.59 perc0.84 on1.57
+241 rms0.140 low13.89 mid3.36 hi0.801 voc1.20 perc0.79 on1.69
+242 rms0.126 low14.71 mid2.47 hi0.763 voc0.58 perc0.85 on2.92
+243 rms0.124 low15.61 mid2.03 hi0.597 voc0.40 perc0.67 on2.41
+244 rms0.100 low11.08 mid1.53 hi0.598 voc0.37 perc0.60 on2.51
+245 rms0.134 low15.50 mid3.00 hi0.783 voc0.81 perc0.83 on2.65
+246 rms0.129 low12.60 mid2.73 hi0.680 voc0.81 perc0.76 on2.18
+247 rms0.115 low13.76 mid2.38 hi0.776 voc0.51 perc0.83 on2.82
+248 rms0.097 low8.83 mid1.74 hi0.620 voc0.39 perc0.61 on2.34
+249 rms0.126 low14.06 mid2.21 hi0.837 voc0.41 perc0.84 on3.06
+250 rms0.136 low13.94 mid3.29 hi0.773 voc1.07 perc0.79 on1.89
+251 rms0.125 low13.49 mid2.52 hi0.743 voc0.62 perc0.83 on2.95
+252 rms0.117 low16.00 mid1.59 hi0.502 voc0.43 perc0.52 on1.81
+253 rms0.109 low11.77 mid2.01 hi0.719 voc0.35 perc0.79 on3.09
+254 rms0.129 low14.66 mid2.84 hi0.744 voc0.75 perc0.79 on2.39
+255 rms0.130 low12.30 mid2.92 hi0.713 voc0.85 perc0.79 on2.46
+256 rms0.105 low11.85 mid2.23 hi0.722 voc0.51 perc0.75 on2.46
+257 rms0.097 low11.11 mid1.73 hi0.515 voc0.27 perc0.62 on2.46
+258 rms0.111 low14.52 mid1.62 hi0.974 voc0.35 perc0.83 on3.09
+259 rms0.153 low13.66 mid3.10 hi1.393 voc1.08 perc1.03 on1.74
+260 rms0.157 low12.48 mid3.31 hi1.009 voc1.28 perc0.88 on1.89
+261 rms0.134 low14.80 mid2.23 hi0.819 voc0.99 perc0.62 on1.43
+262 rms0.179 low12.52 mid3.95 hi1.065 voc1.65 perc0.87 on1.64
+263 rms0.136 low16.88 mid2.49 hi0.818 voc0.88 perc0.75 on1.60
+264 rms0.169 low8.89 mid3.80 hi0.999 voc1.47 perc0.85 on2.01
+265 rms0.159 low10.37 mid3.29 hi0.916 voc1.44 perc0.65 on1.50
+266 rms0.195 low11.73 mid4.07 hi0.883 voc1.75 perc0.78 on2.05
+267 rms0.153 low12.92 mid3.51 hi0.974 voc1.55 perc0.81 on1.56
+268 rms0.144 low12.91 mid4.00 hi0.828 voc1.19 perc0.87 on1.76
+269 rms0.156 low10.20 mid3.14 hi0.479 voc0.83 perc0.49 on1.34
+270 rms0.116 low13.55 mid2.56 hi0.865 voc0.52 perc0.90 on2.19
+271 rms0.141 low12.12 mid2.99 hi0.701 voc0.70 perc0.73 on1.79
+272 rms0.125 low12.66 mid2.74 hi0.762 voc0.61 perc0.80 on1.99
+273 rms0.143 low6.88 mid3.74 hi1.032 voc1.31 perc0.83 on1.71
+274 rms0.159 low12.12 mid3.36 hi0.902 voc1.21 perc0.67 on1.37
+275 rms0.139 low11.87 mid3.33 hi0.735 voc0.98 perc0.73 on1.90
+276 rms0.157 low14.08 mid3.46 hi1.148 voc1.30 perc0.97 on1.59
+277 rms0.173 low13.56 mid3.79 hi1.339 voc1.50 perc0.90 on1.65
+278 rms0.160 low10.56 mid2.31 hi1.008 voc1.32 perc0.52 on1.40
+279 rms0.144 low15.82 mid2.78 hi0.906 voc0.75 perc0.83 on1.95
+280 rms0.122 low11.36 mid2.53 hi0.856 voc0.63 perc0.82 on1.94
+281 rms0.133 low12.96 mid3.04 hi0.996 voc0.87 perc0.85 on2.06
+282 rms0.148 low6.32 mid2.75 hi1.259 voc1.35 perc0.67 on1.51
+283 rms0.158 low15.86 mid2.97 hi1.114 voc1.06 perc0.84 on1.73
+284 rms0.123 low12.77 mid2.95 hi0.743 voc0.79 perc0.77 on1.82
+285 rms0.127 low12.06 mid2.61 hi0.893 voc0.61 perc0.85 on2.22
+286 rms0.174 low13.03 mid2.98 hi1.057 voc1.33 perc0.75 on1.47
+287 rms0.193 low11.51 mid3.01 hi0.977 voc1.68 perc0.63 on1.81
+288 rms0.175 low14.74 mid3.40 hi1.138 voc1.57 perc0.85 on1.80
+289 rms0.133 low10.84 mid2.60 hi0.828 voc0.90 perc0.75 on1.81
+290 rms0.130 low9.11 mid2.49 hi1.091 voc0.94 perc0.84 on2.05
+291 rms0.198 low8.51 mid3.38 hi0.777 voc1.71 perc0.57 on1.48
+292 rms0.188 low13.14 mid3.29 hi1.093 voc1.56 perc0.81 on1.91
+293 rms0.107 low5.68 mid2.03 hi0.539 voc1.15 perc0.33 on1.44
+294 rms0.148 low0.75 mid2.84 hi0.641 voc1.57 perc0.33 on1.46
+295 rms0.074 low6.84 mid1.60 hi0.366 voc0.63 perc0.31 on1.13
+296 rms0.066 low5.03 mid1.71 hi0.669 voc0.82 perc0.45 on1.35
+297 rms0.086 low7.58 mid1.58 hi0.968 voc0.78 perc0.59 on1.19
+298 rms0.126 low3.43 mid2.59 hi0.890 voc1.15 perc0.66 on1.76
+299 rms0.095 low4.04 mid2.11 hi0.402 voc0.38 perc0.40 on1.56
+300 rms0.061 low5.16 mid1.52 hi0.246 voc0.17 perc0.36 on1.99
+301 rms0.080 low7.36 mid2.15 hi0.516 voc0.34 perc0.58 on1.64
+302 rms0.073 low6.03 mid1.57 hi0.725 voc0.31 perc0.67 on1.92
+303 rms0.034 low3.88 mid0.73 hi0.186 voc0.13 perc0.22 on1.77
+304 rms0.048 low6.92 mid0.82 hi0.135 voc0.24 perc0.15 on1.13
+305 rms0.058 low5.18 mid1.48 hi0.477 voc0.54 perc0.39 on1.48
+306 rms0.070 low7.71 mid1.34 hi0.662 voc0.66 perc0.43 on1.06
+307 rms0.072 low3.60 mid2.21 hi0.348 voc0.71 perc0.36 on1.64
+308 rms0.087 low4.84 mid3.10 hi0.545 voc1.28 perc0.45 on1.22
+309 rms0.105 low5.23 mid3.51 hi0.898 voc1.39 perc0.67 on1.16
+310 rms0.137 low4.97 mid3.80 hi1.253 voc1.56 perc0.86 on1.17
+311 rms0.162 low14.49 mid4.59 hi1.101 voc1.63 perc1.00 on1.44
+312 rms0.117 low11.40 mid2.79 hi0.550 voc1.13 perc0.55 on1.73
+313 rms0.140 low18.45 mid2.69 hi0.816 voc0.64 perc0.89 on2.09
+314 rms0.106 low10.90 mid2.00 hi0.672 voc0.43 perc0.74 on2.56
+315 rms0.122 low13.95 mid2.75 hi0.757 voc0.66 perc0.81 on2.53
+316 rms0.114 low8.11 mid2.98 hi0.679 voc0.92 perc0.71 on2.14
+317 rms0.120 low15.65 mid2.15 hi0.684 voc0.54 perc0.74 on2.46
+318 rms0.120 low13.97 mid2.08 hi0.737 voc0.36 perc0.82 on2.54
+319 rms0.118 low12.88 mid2.02 hi0.736 voc0.37 perc0.78 on3.18
+320 rms0.129 low14.36 mid3.08 hi0.767 voc0.96 perc0.74 on2.16
+321 rms0.114 low11.90 mid2.05 hi0.533 voc0.71 perc0.55 on2.25
+322 rms0.136 low18.15 mid2.33 hi0.803 voc0.43 perc0.89 on2.58
+323 rms0.105 low10.83 mid1.87 hi0.669 voc0.36 perc0.73 on2.72
+324 rms0.117 low12.35 mid2.61 hi0.751 voc0.61 perc0.77 on2.82
+325 rms0.114 low8.60 mid2.82 hi0.624 voc0.97 perc0.62 on2.07
+326 rms0.129 low16.55 mid2.42 hi0.766 voc0.54 perc0.86 on2.64
+327 rms0.119 low14.59 mid1.99 hi0.663 voc0.34 perc0.76 on2.35
+328 rms0.116 low12.13 mid1.99 hi0.751 voc0.38 perc0.78 on3.37
+329 rms0.121 low14.14 mid2.57 hi0.645 voc0.97 perc0.54 on1.60
+330 rms0.125 low12.98 mid2.55 hi0.684 voc0.70 perc0.77 on2.68
+331 rms0.130 low17.54 mid2.27 hi0.753 voc0.42 perc0.85 on2.37
+332 rms0.106 low10.66 mid1.89 hi0.680 voc0.37 perc0.74 on2.72
+333 rms0.106 low10.09 mid2.43 hi0.740 voc0.55 perc0.74 on2.97
+334 rms0.118 low11.12 mid2.73 hi0.626 voc0.91 perc0.66 on1.96
+335 rms0.123 low16.47 mid2.22 hi0.708 voc0.46 perc0.81 on2.77
+336 rms0.118 low15.05 mid1.88 hi0.615 voc0.31 perc0.72 on2.45
+337 rms0.104 low11.54 mid1.78 hi0.629 voc0.31 perc0.68 on3.37
+338 rms0.110 low14.52 mid2.04 hi0.605 voc0.71 perc0.52 on1.60
+339 rms0.114 low13.01 mid2.25 hi0.631 voc0.54 perc0.74 on2.76
+340 rms0.119 low16.97 mid1.90 hi0.617 voc0.32 perc0.73 on2.20
+341 rms0.097 low10.44 mid1.80 hi0.639 voc0.31 perc0.71 on2.94
+342 rms0.085 low9.18 mid1.62 hi0.534 voc0.38 perc0.51 on2.49
+343 rms0.114 low13.16 mid2.46 hi0.622 voc0.64 perc0.72 on2.34
+344 rms0.112 low15.85 mid1.89 hi0.611 voc0.36 perc0.73 on2.63
+345 rms0.116 low15.68 mid1.79 hi0.565 voc0.26 perc0.69 on2.53
+346 rms0.089 low10.36 mid1.46 hi0.514 voc0.30 perc0.55 on2.80
+347 rms0.107 low15.64 mid1.43 hi0.615 voc0.30 perc0.56 on2.00
+348 rms0.089 low12.97 mid1.36 hi0.445 voc0.11 perc0.59 on2.45
+349 rms0.105 low16.40 mid1.21 hi0.403 voc0.07 perc0.54 on2.27
+350 rms0.071 low8.82 mid1.24 hi0.415 voc0.07 perc0.54 on2.78
+351 rms0.077 low11.00 mid0.85 hi0.328 voc0.06 perc0.39 on1.93
+352 rms0.092 low13.49 mid1.27 hi0.422 voc0.06 perc0.57 on2.69
+353 rms0.098 low15.23 mid1.23 hi0.407 voc0.05 perc0.57 on2.53
+354 rms0.107 low15.74 mid1.22 hi0.382 voc0.05 perc0.54 on2.72
+355 rms0.063 low10.16 mid0.54 hi0.219 voc0.07 perc0.29 on1.91
+356 rms0.108 low15.93 mid1.18 hi0.568 voc0.08 perc0.59 on2.57
+357 rms0.087 low12.86 mid1.28 hi0.389 voc0.07 perc0.56 on2.38
+358 rms0.099 low15.43 mid1.17 hi0.417 voc0.05 perc0.56 on2.64
+359 rms0.059 low6.44 mid0.99 hi0.342 voc0.06 perc0.41 on2.23
+360 rms0.094 low14.22 mid1.10 hi0.391 voc0.05 perc0.52 on2.52
+361 rms0.092 low13.55 mid1.23 hi0.407 voc0.06 perc0.56 on2.54
+362 rms0.094 low14.40 mid1.24 hi0.406 voc0.06 perc0.57 on2.67
+363 rms0.098 low14.78 mid1.06 hi0.318 voc0.05 perc0.46 on2.57
+364 rms0.068 low10.38 mid0.68 hi0.281 voc0.06 perc0.37 on2.00
+365 rms0.097 low14.27 mid1.14 hi0.561 voc0.07 perc0.59 on2.60
+366 rms0.080 low11.46 mid1.25 hi0.397 voc0.06 perc0.56 on2.38
+367 rms0.078 low11.51 mid1.12 hi0.409 voc0.05 perc0.53 on2.68
+368 rms0.061 low7.45 mid0.94 hi0.334 voc0.06 perc0.42 on2.16
+369 rms0.083 low11.93 mid1.08 hi0.409 voc0.05 perc0.55 on2.60
+370 rms0.046 low5.42 mid0.74 hi0.163 voc0.03 perc0.23 on1.76
+371 rms0.041 low5.35 mid0.65 hi0.191 voc0.04 perc0.24 on2.11
+372 rms0.040 low6.28 mid0.18 hi0.058 voc0.04 perc0.06 on1.00
+373 rms0.031 low2.95 mid0.71 hi0.188 voc0.05 perc0.25 on2.11
+374 rms0.036 low4.34 mid0.61 hi0.144 voc0.03 perc0.20 on1.30
+375 rms0.033 low3.18 mid0.71 hi0.186 voc0.04 perc0.24 on2.15
+376 rms0.031 low3.72 mid0.58 hi0.175 voc0.04 perc0.21 on1.72
+377 rms0.029 low2.49 mid0.68 hi0.174 voc0.04 perc0.23 on1.82
+378 rms0.027 low2.71 mid0.59 hi0.191 voc0.04 perc0.23 on2.07
+379 rms0.029 low2.63 mid0.66 hi0.163 voc0.02 perc0.22 on1.80
+380 rms0.023 low2.36 mid0.54 hi0.175 voc0.04 perc0.21 on2.10
+381 rms0.019 low2.85 mid0.19 hi0.075 voc0.04 perc0.07 on1.01
+382 rms0.022 low1.27 mid0.67 hi0.183 voc0.04 perc0.24 on2.12
+383 rms0.014 low0.81 mid0.49 hi0.134 voc0.02 perc0.17 on1.20
