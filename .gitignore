@@ -42,3 +42,6 @@ now/build/
 # now2: regenerable build data and downloaded models
 now2/build/
 now2/models/
+
+# now3: regenerable build data
+now3/build/
