@@ -263,6 +263,10 @@ def _frame(t):
         items.append(it)
         items.append(mono_on(P0, "A SPECULATIVE FILM", LOGO_X + LOGO_W, y0 + lh + 70 + 40, 22, INK, 0.7,
                              anchor=(1, 0), chars=(d - LOCK - 1.25) * 40, order=-56))
+        import v7
+        if v7.on("credit", "ON"):     # author credit, typed on after the slate line
+            items.append(mono_on(P0, "By @notsonihal", LOGO_X + LOGO_W, y0 + lh + 70 + 40 + 34, 22, INK, 0.7,
+                                 anchor=(1, 0), chars=(d - LOCK - 1.55) * 40, order=-56))
     # the slant, measured while the lines are flat
     if T_SWEEP[0] < d < T_ORB[0] and forge7.mode() != "CUT6":
         a_ = seg(d, 0.95, 1.10)
